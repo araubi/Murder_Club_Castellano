@@ -1,0 +1,106 @@
+# Ralph (cont.), Sherry McDonald, Wilbur Ford (profesor), James McBain
+99:0219|«Casi no recuerdo la cara de mi primer padre.»
+99:0220|«No sé nada de ese caso.»
+99:0222|«No tengo coche. Siempre voy en moto.»
+99:0232|«No, nada.»
+99:0234|«Sí, ¿qué desea?»
+99:0235|«Perdone, pero me encuentro mal. ¿Podría volver más tarde?»
+99:0236|«Soy Sherry McDonald.»
+99:0237|«Tengo 28 años.»
+99:0238|«Trabajo en Robbins & Co.»
+99:0240|«Estoy sola. Tenía una única hermana, pero murió.»
+99:0241|«Solo por afición, de vez en cuando escribo novelas.»
+99:0242|«Tengo el título de secretaria. Sé mecanografía y taquigrafía.»
+99:0243|«Nací en Nueva York. Llegué aquí hace dos años.»
+99:0244|«Pertenezco al sindicato de secretarias. Y a veces voy a la tertulia de escritores de la ciudad.»
+99:0245|«Me quedé de piedra al saber que habían matado al jefe. Ojalá atrapen pronto al culpable.»
+99:0247|«Lo siento mucho por ella.»
+99:0248|«No me diga que ella...»
+99:0249|«El presidente de honor es muy exigente con el trabajo. Por el trabajo, no repara en medios.»
+99:0251|«Es el hermano del jefe. Por lo visto no se llevaban muy bien.»
+99:0253|«La veo de vez en cuando; es muy amable.»
+99:0255|«Venía de vez en cuando a la oficina. Parece que hablaba de negocios con el jefe.»
+99:0257|«Pues nunca he hablado con ella.»
+99:0259|«Venía a veces a ver al jefe para preparar las reuniones del White Hawk Club.»
+99:0261|«Pues nunca lo he visto.»
+99:0263|«No lo conozco bien.»
+99:0265|«Por lo visto es gemelo de la señora Janet.»
+99:0267|«Es el médico de cabecera de los Robbins. Amigo del presidente de honor.»
+99:0271|«Es la criada de los Robbins.»
+99:0279|«Es amigo del presidente de honor y dueño del “Gaslight Theater”.»
+99:0281|«En la tertulia de escritores no tiene muy buena fama. Dicen que se metió en líos en Nueva York y por eso vino a esta ciudad.»
+99:0283|«Ah, es esa persona. La que llamó por teléfono al jefe.»
+99:0285|«Ese día justo había faltado al trabajo. Por la tarde salí de compras. Hacia las seis compré una hamburguesa en el “Big Burger” del distrito A y volví a casa. Por la noche estuve en casa.»
+99:0286|«... N-no lo sé. Por la noche no vino nadie y no salí.»
+99:0288|«... N-no lo sé...»
+99:0289|«¿De qué me habla?»
+99:0290|«... Yo... nunca he usado una pistola.»
+99:0291|«No pienso casarme. He visto el matrimonio desgraciado de mi hermana...»
+99:0293|«Mi coche es rosa.»
+99:0295|«Yo no llevo peluca.»
+99:0307|«Más o menos una semana antes del crimen, vino a la oficina a ver al jefe un desconocido con gafas de sol. Después de verlo, el jefe estuvo un tiempo pensativo; no era el de siempre.»
+99:0308|«Nada más...»
+99:0309|«¿Investigando el caso?»
+99:0310|«¿Ha encontrado alguna pista para resolver el caso?»
+99:0311|«Me llamo Wilbur Ford.»
+99:0313|«Enseño psicología en la universidad.»
+99:0315|«Mujer y tres hijos.»
+99:0316|«Pasear por sitios como este, pensando con calma.»
+99:0317|«Soy doctor en psicología.»
+99:0318|«Nací en Washington.»
+99:0319|«Soy miembro de la sociedad de psicología.»
+99:0320|«Ah, la víctima del asesinato del otro día. Lo vi en el periódico.»
+99:0322|«¿La joven viuda de la víctima? Es la hermana de un alumno mío.»
+99:0323|«Ella no podría matar a nadie.»
+99:0324|«Es el presidente de honor de Robbins & Co., ¿no?»
+99:0325|«¿Puede ser el culpable?»
+99:0326|«Pues nunca lo he visto.»
+99:0327|«Puede que sea el culpable.»
+99:0336|«Es el padre de Ralph.»
+99:0337|«He oído que lo han detenido...»
+99:0338|«Es la madre de Ralph.»
+99:0340|«Soy el profesor de su seminario. Es un estudiante muy aplicado. Creo que su tema de investigación era “La psicología del crimen perfecto”.»
+99:0341|«¿Él tenía un motivo?»
+99:0342|«Es el forense de este caso, ¿no?»
+99:0343|«Ese hombre sabe algo.»
+99:0352|«Ah, la chica del Hungry. Yo también voy a beber allí de vez en cuando. Es un sitio muy agradable.»
+99:0354|«Pues nunca lo he visto.»
+99:0356|«Ese que dice que escribe novelas, ¿no? Lo he visto en el Hungry. Los de ese tipo no cometen grandes crímenes: son apocados y cobardes.»
+99:0358|«No me suena ese nombre.»
+99:0360|«Estuve en mi despacho de la universidad. Se acercaba un congreso y pasé la noche en vela escribiendo un artículo. Hay varios testigos. Lo siento, pero no soy el culpable.»
+99:0362|«La agresión que ocurrió aquí, ¿no? Como investigador estudio todo tipo de delitos, así que la conozco. Creo que sigue sin resolver.»
+99:0363|«Fui a ver a la víctima, la señorita Shields, para hablar con ella. Por cómo reaccionó, sospecho que tiene alguna idea de quién fue el agresor.»
+99:0364|«Ese caso me interesa muchísimo. Desde el principio tiene muchos puntos poco naturales. Fue un crimen planeado y muy meticuloso. Seguro que hay varias personas implicadas.»
+99:0365|«Por cierto, al parecer la tumba de Henry Crane, el hombre que se tuvo por culpable, está en este cementerio.»
+99:0366|«Sé que hace veinte años existió un grupo así. Me gustaría hacer muchas preguntas a los socios de entonces.»
+99:0367|«Creo que en algún sitio quedará una lista de socios o algo parecido.»
+99:0368|«La casa de Henry Crane ardió y, al final, desaparecieron todas las pistas sobre él. Eso es lo sospechoso.»
+99:0369|«Henry Crane no dejó ninguna prueba de su aspecto físico. Y se supone que todo el mundo lo ha olvidado. Esa es la clave del caso.»
+99:0370|«Fui mirando las tumbas una por una y encontré la de alguien que murió justo el año de aquel caso. En la lápida ponía “Robert McNally”. Está muy cerca de la tumba de Crane.»
+99:0371|«Es solo una hipótesis, pero... ¿y si Henry Crane no hubiera muerto? Si el cadáver enterrado fuera de otra persona, quizá se le podría tirar del hilo al caso del Liberty Bank...»
+99:0372|«Una tumba sin huesos... Por lo visto, Henry Crane sigue vivo en alguna parte. Y además, en esta misma ciudad...»
+99:0382|«Este asesinato parece esconder muchos misterios.»
+99:0384|«No tengo nada que contarle a la policía.»
+99:0385|«Váyase de una vez. No tengo nada que hablar con usted.»
+99:0386|«James McBain.»
+99:0387|«Tengo 56 años.»
+99:0388|«Dirijo el Gaslight Theater.»
+99:0389|«Del grupo B.»
+99:0390|«No tengo familia.»
+99:0391|«El día que deje los puros será el día que me muera.»
+99:0392|«Tengo tantas que me da pereza contarlas una por una.»
+99:0393|«Nací en esta ciudad.»
+99:0394|«Pertenezco a la asociación de comerciantes de la ciudad.»
+99:0395|«Era un hombre muy capaz, pero por lo mismo tenía muchos enemigos.»
+99:0397|«Se ha quedado viuda recién casada, la pobre. Pero es joven; podrá rehacer su vida.»
+99:0398|«¿Lo han detenido?»
+99:0399|«Nos conocemos desde hace veinte años.»
+99:0400|«Edward es inocente.»
+99:0401|«Ahora que Bill no está, él sacará adelante Robbins & Co.»
+99:0402|«Fred no es capaz de matar a nadie.»
+99:0403|«Parece que se ha convertido en una buena esposa.»
+99:0405|«Dicen que HH Company está en apuros.»
+99:0406|«Ese sí parece capaz.»
+99:0407|«No lo trato, así que no lo sé.»
+99:0409|«Poco fiable, pero un joven serio.»
+99:0411|«Carrington, el de la inmobiliaria, es un tipo raro. No lo trato.»

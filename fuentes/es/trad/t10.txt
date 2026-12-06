@@ -1,0 +1,97 @@
+# Lucy Holding (cont.), Simon Rendell, Susie McNally
+98:0319|«Soy socia del “Anemone Club”.»
+98:0320|«Estoy de verdad sorprendida. Todavía no me creo que la víctima de un asesinato sea de una familia emparentada con los Holding.»
+98:0322|«La boda de Bill y Janet se celebró hace solo medio año en la “iglesia de St. North”, en el distrito C. Que aquella novia tan guapa sea ya viuda... qué pena me da.»
+98:0323|«No será la culpable, ¿verdad?»
+98:0324|«Dicen que el señor Robbins hizo cosas muy despiadadas para hacer crecer Robbins & Co. Por lo visto hundió a algunos de sus clientes.»
+98:0325|«¿Es verdad que lo han detenido?»
+98:0326|«Comparado con su hermano es algo más formal. Pero comparado con mi hijo, le falta mucho.»
+98:0328|«Parece dulce, pero es una nuera de lo más capaz.»
+98:0330|«Desde lo que pasó está muy decaída. Tampoco duerme bien por las noches; me tiene preocupada.»
+98:0331|«¡La policía se ha vuelto loca si cree que mi marido es el culpable! Él no es capaz de algo así. Suéltenlo cuanto antes.»
+98:0334|«Es un hijo que quiere mucho a su madre. La noche del crimen se quedó todo el rato a mi lado mientras yo estaba acostada, que me encontraba mal.»
+98:0338|«Le propuse entrar en el “Anemone Club”, pero no quiso. Dice que no le gustan los sitios con mucha gente.»
+98:0342|«Ese doctor también es un caso, ¿eh? Mira que acoger a la hija de un amigo que ni siquiera es de la familia. Será que se siente solo de viudo.»
+98:0344|«Es la enfermera del doctor Simon.»
+98:0346|«Es la criada de los Robbins, ¿no? Una descarada.»
+98:0348|«No lo sé.»
+98:0354|«Desde joven siempre andaba de juerga con el señor Robbins.»
+98:0358|«No lo sé.»
+98:0360|«Aquel día estaba agotada por la fiesta del día anterior y me acosté pronto. Así que estuve todo el tiempo en el dormitorio de esta casa.»
+98:0362|«No entiendo nada de la empresa. Se lo dejo todo a mi marido.»
+98:0364|«Es una asociación benéfica de señoras de la zona. Yo soy la presidenta.»
+98:0366|«Mi marido trabajaba para mi padre. Así nos conocimos y nos casamos.»
+98:0368|«Ahora que lo dice, recuerdo algo así. Mi padre tenía negocios con el Liberty Bank en aquella época y creo recordar que estaba muy alterado.»
+98:0370|«Sí, cuando yo era joven creo que era el nombre de un club que formaron los que llamaban “los locos de la novela policiaca” de la ciudad.»
+98:0372|«No recuerdo bien ese caso.»
+98:0382|«Ahora que lo pienso, la noche del crimen me encontraba mal y llamé al doctor Rendell para que viniera a verme, pero no contestó nadie. ¿Habría salido?»
+98:0384|«¿Quería algo de mí?»
+98:0385|«¿Hay algo más?»
+98:0386|«Me llamo Simon Rendell.»
+98:0387|«Tengo 58 años.»
+98:0388|«Soy médico.»
+98:0390|«Mi mujer murió hace cinco años. No tengo hijos, pero vivo con una joven, la enfermera Susie McNally.»
+98:0391|«Coleccionar obras de arte.»
+98:0392|«Tengo el título de médico.»
+98:0393|«Soy de Boston. Vivo en esta ciudad desde hace treinta años.»
+98:0394|«Pertenezco al colegio de médicos.»
+98:0395|«Es un caso muy lamentable. Lo conocía desde siempre; era como un hijo para mí. Ha sido un golpe muy duro.»
+98:0397|«La pobre parecía muy afectada.»
+98:0398|«¿Ella es la culpable...?»
+98:0399|«Es un viejo amigo. Un hombre de voluntad férrea que lleva hasta el final lo que se propone.»
+98:0401|«Es un joven serio y bueno.»
+98:0402|«No puedo creer que Fred sea el culpable.»
+98:0403|«Desde que se casó parece muy tranquila. El señor Robbins debe de estar deseando ver a un nieto.»
+98:0405|«No me gusta mucho la gente tan zalamera.»
+98:0407|«Es charlatana, pero buena señora.»
+98:0409|«Apenas he hablado con él, así que no lo conozco bien.»
+98:0411|«No lo sé. No tengo nada especial que contarle.»
+98:0413|«Es la madre de Janet. Una señora muy elegante.»
+98:0415|«Por lo visto es gemelo de Janet.»
+98:0419|«Ahora mismo ha ido a casa. Mi casa está aquí al lado.»
+98:0421|«Dice lo que piensa sin rodeos, pero en el fondo es buena persona.»
+98:0423|«Es la secretaria de Bill.»
+98:0429|«Es mi compañero de juergas. Los dos vivimos solos a nuestro aire y nos visitamos a menudo.»
+98:0431|«Lo vi una vez. Parece un hombre sospechoso.»
+98:0435|«Aquella noche tenía que consultar unas cosas y estuve aquí hasta medianoche. Creo que volví a casa hacia la una.»
+98:0436|«Estuve aquí todo el rato. No salí a ningún sitio.»
+98:0437|«Sí, en la clínica hay muchos bisturís. ¿Qué pasa con eso?»
+98:0438|«No tengo nada especial que contarle...»
+98:0439|«¿Una foto de la habitación de Susie? No sé nada de eso.»
+98:0441|«No es mío.»
+98:0443|«¿De qué me habla?»
+98:0444|«Yo no sé nada.»
+98:0445|«Creo que hubo un caso así. Hace veinte años yo trabajaba aún en el hospital universitario y estaba muy ocupado, así que no lo recuerdo bien.»
+98:0446|«¿Qué tiene que ver un médico con un desfalco? Yo no sé nada.»
+98:0448|«No tengo nada que contarle.»
+98:0449|«Mi mujer murió de una enfermedad hace cinco años.»
+98:0451|«Sí, llevo un Mercedes azul.»
+98:0453|«Pues yo no sé nada.»
+98:0457|«Lo pensé al hacer la autopsia de Bill: las heridas de la espalda no eran muy profundas. Parecían las de alguien con poca fuerza, como una mujer, que lo apuñaló varias veces para rematarlo.»
+98:0459|«Sí, ¿qué ocurre...?»
+98:0460|«¿Algo más...?»
+98:0461|«Soy Susie McNally.»
+98:0463|«Soy enfermera en la clínica Rendell.»
+98:0464|«Del grupo B.»
+98:0465|«No tengo padres ni hermanos. Estoy sola.»
+98:0466|«Escuchar música.»
+98:0467|«Tengo el título de enfermera.»
+98:0468|«Nací en Pensilvania. Vivo aquí desde hace seis años.»
+98:0469|«No pertenezco a ninguno.»
+98:0470|«Pobre hombre. Solo hablé con él cuando estuvo ingresado en la clínica Rendell por apendicitis hace un año; apenas lo conocía. Ojalá atrapen pronto al culpable.»
+98:0472|«Pues no lo conozco bien...»
+98:0473|«¿No me diga que ella mató a Bill...?»
+98:0474|«Viene de vez en cuando a ver al doctor Rendell. Creo que también vino la noche antes del crimen.»
+98:0476|«Es buena persona, pero... yo...»
+98:0477|«¿No me diga que él mató a Bill...?»
+98:0478|«No lo conozco bien.»
+98:0482|«Nunca he hablado con ella.»
+98:0484|«Pues no lo conozco bien.»
+98:0490|«No tengo nada especial que contarle.»
+98:0492|«Por lo visto mi padre y el doctor Rendell eran íntimos amigos. Por eso, cuando murió mi madre y me quedé sin familia, me acogió. Hasta me pagó los estudios de enfermería. Ahora es como un padre para mí.»
+98:0493|«El doctor no es el culpable.»
+98:0496|«Parece que a la señora Smith no le caía bien el señor Robbins, el que mataron. Cuando él estuvo ingresado ni siquiera vino a verlo.»
+98:0502|«No lo sé.»
+98:0504|«Es amigo del doctor Rendell. El doctor va a veces a casa del señor McBain. Creo que me dijo que la noche del crimen también había ido a casa del señor McBain.»
+98:0510|«Estaba en mi habitación.»
+98:0511|«Aquella noche no salí a ningún sitio.»

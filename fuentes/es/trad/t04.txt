@@ -1,0 +1,115 @@
+# Final; búsquedas en casas; Robbins & Co., HH Company, inmobiliaria, cine, pub, banco, hamburguesería, Heart Safe, hotel; Edward
+96:0699|El caso estaba resuelto... J.B. se quedó a orillas del río Liberty. Como siempre, sacó un cigarrillo del bolsillo y lo encendió. Y se quedó largo rato mirando la lucecita que brillaba al otro lado del río...
+97:0001|Aquí no parece haber nadie más.
+97:0002|La persona a la que había llamado estaba delante de J.B.
+97:0003|J.B. aún no tenía la orden para registrar esta casa.
+97:0004|Al enseñarle la orden de registro, la persona se apartó.
+97:0005|En esta habitación no parecía que fuera a encontrar más pistas.
+97:0006|No había nada que pudiera ayudar a resolver el caso.
+97:0007|J.B. estaba allí.
+97:0008|Llamada por J.B., acudió una persona de la casa.
+97:0009|Cuando J.B. decidió seguir investigando, la persona se apartó.
+97:0010|Llamada por J.B., apareció la persona en cuestión.
+97:0011|No había nadie.
+97:0012|J.B. salió a investigar.
+97:0013|Estaba detenido y no había nadie.
+97:0014|J.B. llegó al concesionario de coches que presidía la víctima.
+97:0015|Cerca de la entrada del edificio había aparcados varios coches nuevos.
+97:0016|J.B. salió de Robbins & Co.
+97:0017|«¿Desea algo?» Salió un empleado.
+97:0018|«¿Todavía está investigando algo?» El empleado salió con cara de fastidio.
+97:0019|En la oficina los empleados trabajaban como siempre, como si no hubiera pasado nada.
+97:0020|«Si viene a hablar del difunto presidente, creo que el presidente de honor le atenderá en el despacho del fondo. Pase por aquí.»
+97:0021|«El presidente de honor no está. Haga el favor de marcharse», dijo el empleado con frialdad.
+97:0022|Guiado por el empleado, J.B. entró en lo que parecía el despacho del presidente.
+97:0023|El presidente de honor miraba a J.B. con cara de pocos amigos.
+97:0024|J.B. llegó a la empresa de cosméticos que dirigía Holding.
+97:0025|En el escaparate junto a la entrada había un cartel publicitario de cosméticos. Unos ojos enormes miraban fijamente a J.B.
+97:0026|J.B. salió de la oficina.
+97:0027|«Bienvenido.» La recepcionista rubia recibió a J.B. con una sonrisa.
+97:0029|En el aire flotaba un dulce aroma a colonia.
+97:0030|«Vaya, ¿es usted de la policía? Lo siento, el presidente no está, pero sí el director general. Pase por aquí.»
+97:0032|Hicieron pasar a J.B. al despacho del fondo.
+97:0033|«¿Es usted de la policía?» El director general salió a recibir a J.B.
+97:0034|J.B. estaba ante la puerta de una pequeña inmobiliaria.
+97:0035|En el escaparate se veían muchos anuncios de pisos y casas.
+97:0036|J.B. salió de la inmobiliaria.
+97:0037|«¿Desea algo?», se oyó una voz grave, y salió el dueño.
+97:0038|«Ah, es usted...» El dueño puso mala cara.
+97:0039|En la pequeña oficina no parecía haber nadie más.
+97:0041|Joe Carrington estaba detenido y la puerta de la calle estaba cerrada.
+97:0044|J.B. se detuvo ante un pequeño cine de barrio.
+97:0045|En la fachada había muchos carteles de películas.
+97:0046|J.B. salió del cine.
+97:0047|«Señor, tiene que comprar la entrada», le dijo una chica.
+97:0048|«¡Vaya, el inspector!», dijo una voz alegre.
+97:0049|En la vieja sala había muy pocos espectadores.
+97:0054|J.B. llegó al pub donde estuvo por última vez la víctima, Bill Robbins.
+97:0055|Al otro lado de la calle, frente al local, corría el río.
+97:0056|¿Adónde fue Bill Robbins al salir de aquí...? Pensando en ello, J.B. salió del local.
+97:0057|«Vaya, ¿es usted policía? ¿Está haciendo preguntas?» Salió el dueño del local.
+97:0058|«¿Todavía tiene algo que investigar?» Apareció el dueño.
+97:0059|Por lo visto aún no habían abierto, y el local estaba en silencio.
+97:0064|J.B. llegó ante un banco llamado Liberty Bank.
+97:0065|Alrededor del banco no había nada especial.
+97:0066|J.B. bajó las escaleras del banco.
+97:0067|«Bienvenido.» Al ver a J.B., una empleada de información se le acercó.
+97:0069|Dentro del banco había mucha gente.
+97:0070|«¿Es usted de la policía? Si desea ver al director, le acompaño.»
+97:0072|Acompañaron a J.B. al despacho del director, al fondo del banco.
+97:0073|Al director no le hacía ninguna gracia la visita repentina de un policía.
+97:0074|J.B. llegó a una hamburguesería de la calle principal.
+97:0075|Desde la entrada llegaba un olor delicioso a hamburguesas y patatas fritas.
+97:0076|J.B. salió de la hamburguesería con un poco de hambre.
+97:0077|«¡Bienvenido! ¿Le apetece una hamburguesa con queso?» Salió un dependiente.
+97:0078|«¡Bienvenido! Tenemos patatas fritas recién hechas.»
+97:0079|El local estaba abarrotado de jóvenes y de familias.
+97:0084|J.B. estaba ante una agencia de seguros al fondo de un callejón largo y estrecho.
+97:0085|En la puerta había un letrero: «Heart Safe».
+97:0086|Un asesinato y un seguro millonario... J.B. se quedó un rato allí parado.
+97:0087|«¿Qué quiere?», dijo un hombre con desgana al salir.
+97:0089|En la estrecha oficina solo había una mesa y una silla.
+97:0094|J.B. estaba ante un gran hotel a la orilla del río.
+97:0095|Las ventanas de las habitaciones eran grandes y en sus cristales se reflejaban el cielo azul y las nubes.
+97:0096|J.B. salió del hotel.
+97:0097|«Bienvenido. Es usted de la policía, ¿verdad? Gracias por su trabajo.» Se acercó el gerente, un hombre con bigote.
+97:0099|Sonaba una música tranquila.
+97:0104|«¿Qué quiere?»
+97:0105|«Creía que ya no tenía nada que ver con la policía.»
+97:0106|«Soy Edward Robbins.»
+97:0107|«Tengo 60 años.»
+97:0108|«Soy el presidente de honor de Robbins & Co.»
+97:0109|«¿Mi grupo sanguíneo? Nunca me lo he mirado.»
+97:0110|«Mi hijo Bill, al que mataron; su hermano Fred, y mi hija Kate, que está casada. Somos tres.»
+97:0111|«El trabajo es casi mi afición.»
+97:0112|«Tengo licencia para pilotar avionetas Cessna.»
+97:0113|«Nací en esta ciudad y me crie aquí.»
+97:0114|«Soy director gerente de la Cámara de Comercio.»
+97:0115|«No quiero hablar más de mi hijo muerto. Para el trabajo de Bill, pregunte a su secretaria, Sherry McDonald.»
+97:0117|«Janet es una buena nuera. Todavía es joven; quiero que olvide pronto a Bill y empiece una vida nueva.»
+97:0118|«¿Janet es la culpable?»
+97:0119|«......»
+97:0121|«Ahora que Bill no está, el heredero de los Robbins es Fred. A partir de ahora tendrá que ser más responsable.»
+97:0122|«Fred no ha hecho nada. Suéltenlo cuanto antes.»
+97:0123|«Es una buena hija que quiere a sus padres. Creo que se llevaba bien con Bill.»
+97:0125|«Como empresario, deja bastante que desear.»
+97:0126|«Ese hombre es capaz de cualquier cosa. Investíguenlo cuanto antes.»
+97:0127|«No lo trato mucho, así que no sé.»
+97:0129|«Como hombre es un poco blando, pero parece que con Kate es atento.»
+97:0131|«Es un tipo raro. No congeniamos, y desde la boda de Bill apenas hemos hablado.»
+97:0133|«No lo trato, así que no lo sé.»
+97:0135|«No lo conozco bien.»
+97:0137|«Es un viejo amigo y nuestro médico de cabecera.»
+97:0138|«Simon no es el culpable. ¿Dónde tiene los ojos la policía?»
+97:0139|«Ah, sí, la enfermera de Rendell.»
+97:0141|«Es la asistenta que tenemos en casa desde que murió mi mujer, Helen.»
+97:0143|«Hoy tiene el día libre.»
+97:0145|«No lo conozco.»
+97:0147|«¿Quién es ese?»
+97:0149|«McBain y yo somos amigos desde jóvenes.»
+97:0151|«Dicen que es un novelista que no vende nada. Con un tipo tan raro rondando por aquí, la ciudad se echa a perder.»
+97:0152|«Ese hombre parece capaz de cualquier cosa. ¿Por qué no lo interroga?»
+97:0153|«No conozco a ese hombre. Nunca lo he visto.»
+97:0154|«Vaya, ¿han atrapado al culpable? Me alegro.»
+97:0155|«Aquella noche estuve en casa de mi amigo James McBain. Volví hacia las once y me acosté enseguida.»
+97:0156|«Ya le he dicho que estuve en casa de McBain. Qué hombre más pesado.»

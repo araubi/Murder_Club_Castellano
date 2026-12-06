@@ -1,0 +1,81 @@
+# Danny Biggers (cont.); registros: casa de Bill, de Edward, de los Holding, clínica y casa de Rendell
+98:0699|«Ahora es un pez gordo, pero el señor Robbins y yo fuimos juntos al instituto. Ya entonces era un alumno modelo y un perfeccionista.»
+98:0703|«La señora de Holding viene a menudo a comprar. Siempre es sonriente y agradable.»
+98:0705|«Es el presidente de HH Company, ¿no?»
+98:0707|«No lo conozco bien.»
+98:0709|«No conozco al marido de la señora Kate.»
+98:0711|«Creo que nunca lo he visto.»
+98:0715|«No lo conozco.»
+98:0717|«Yo también le pedí una vez que me echara las cartas.»
+98:0719|«Es la enfermera del doctor Rendell, ¿no? Ahora tiene cara de sufrir por amor.»
+98:0721|«Es la criada de los Robbins.»
+98:0723|«Pues yo no lo sé.»
+98:0727|«¿Quién será? No lo conozco.»
+98:0729|«Es el dueño del cine. Apenas he hablado con él.»
+98:0731|«Es el novelista que no vende nada y vive en los apartamentos de ahí delante. Siempre está fanfarroneando. Últimamente parece que le sobra el dinero; también compra mucho en mi tienda.»
+98:0735|«Como siempre, cerré la tienda a las ocho, recogí y me fui. A las nueve ya estaba en casa.»
+98:0737|«Pues sí, fue dos o tres días antes del crimen. Con lo que pasó después, me quedé muy preocupado. ¿No habrán usado el cuchillo que me robaron?»
+98:0739|«Sí, hubo un caso así. Entonces no se hablaba de otra cosa en la ciudad. Al final el dinero no apareció, ¿no? ¿Adónde iría a parar aquella fortuna?»
+98:0741|«Ah, sí, había un club así. Se reunían aficionados a la novela policiaca. Decían que iban con corbata roja. Fue hace unos veinte años.»
+98:0743|«Donde se quemó aquella casa ahora está el aparcamiento de Robbins & Co.»
+98:0745|«Yo tengo una ranchera marrón.»
+98:0757|«No noté nada raro.»
+98:0759|Una luz suave inundaba el salón.
+98:0760|Por lo visto, aquí no había nada que pudiera servir de pista.
+98:0763|La habitación, propia de unos recién casados, estaba muy ordenada.
+98:0764|No encontró nada que pudiera servir de pista.
+98:0765|J.B. vio que algo pequeño brillaba debajo de la cama. Era un pendiente plateado que se le había caído a alguien.
+98:0766|J.B. se guardó el pendiente en el bolsillo.
+98:0767|Era el despacho de Bill Robbins. Desde el crimen nadie lo había tocado.
+98:0768|No parecía haber nada relacionado con el caso.
+98:0769|J.B. examinó con cuidado, uno por uno, los objetos del cajón. De repente, su mirada se detuvo en un papel. Era un pagaré por una gran suma dirigido a Bill Robbins.
+98:0770|J.B. cogió el papel.
+98:0771|La cocina estaba muy limpia, pero no parecía que se usara.
+98:0772|J.B. buscó en los armarios, pero no encontró nada más.
+98:0773|J.B. registró los armarios de la cocina. Al abrir la segunda puerta, apareció un cuchillo fino que bien podía ser el arma del crimen.
+98:0774|J.B. requisó el cuchillo como prueba.
+98:0775|Como correspondía a la casa de un notable de la ciudad, los muebles eran magníficos.
+98:0776|No encontró nada que sirviera de pista.
+98:0779|Era la habitación del cabeza de familia de los Robbins.
+98:0780|No parecía haber nada especial.
+98:0781|J.B. se fijó en un cuadro colgado de la pared. Por curiosidad miró detrás del marco y, de entre el marco y la pared, cayó un papel. Era un recorte de periódico amarillento.
+98:0782|¿Qué significaría este artículo...? J.B. se guardó el recorte en el bolsillo.
+98:0783|En la pared había varios pósteres grandes. Por lo demás, era una habitación sencilla con solo una cama.
+98:0784|En esta habitación no parecía haber nada que oliera a delito.
+98:0785|J.B. se fijó en un sobre blanco junto a la almohada. No llevaba destinatario, pero parecía una carta para alguien.
+98:0786|J.B. se guardó la carta en el bolsillo.
+98:0787|La habitación de la criada era pequeña y sencilla.
+98:0788|Sobre un estante había cartas de tarot. Pero no parecía haber nada relacionado con el caso.
+98:0791|Las camas de la habitación de invitados de los Robbins estaban perfectamente hechas y todo estaba impecable. J.B. pensó sin querer en Pamela Smith.
+98:0792|En la habitación de invitados no había nada que sirviera de pista.
+98:0795|Era una cocina amplia.
+98:0796|En esta cocina no había ningún cuchillo que pudiera ser el arma.
+98:0799|Era un salón amplio.
+98:0800|No encontró nada que sirviera de pista.
+98:0803|En el centro del dormitorio había una gran cama con llamativos adornos dorados, al gusto de la señora.
+98:0804|En el armario se amontonaban los vestidos de la señora Lucy, pero de momento no había nada que pareciera útil para resolver el caso.
+98:0807|A diferencia de la de Tony y su mujer, la habitación de Michael y la suya tenía un ambiente tranquilo y sosegado.
+98:0808|En esta habitación no encontró nada relacionado con el crimen.
+98:0811|Era una habitación con solo dos camas individuales.
+98:0812|J.B. registró la habitación de arriba abajo, pero no encontró nada que pudiera servir de pista.
+98:0813|Bajo una colcha de encaje, J.B. encontró un cuaderno de tapas negras. Estaba lleno de cifras: parecía la contabilidad de alguna empresa.
+98:0814|J.B. requisó la contabilidad.
+98:0815|En la cocina olía a dulce, como si acabaran de hornear un pastel. Sobre la mesa estaba preparado el té.
+98:0816|J.B. registró la cocina, pero no encontró ni un cuchillo que pudiera ser el arma ni nada que sirviera de pista.
+98:0819|En la recepción olía a desinfectante de hospital.
+98:0820|Aquí no había nada que pareciera tener relación con el caso.
+98:0823|Era la consulta.
+98:0824|Contra lo que J.B. esperaba, aquí no parecía haber ninguna pista.
+98:0827|En la habitación de paredes blancas había una cama de hospital de tubo metálico.
+98:0828|J.B. no pudo encontrar aquí nada que sirviera de pista.
+98:0829|Debajo de la cama había una bolsa de papel arrugada. Al mirar dentro, J.B. vio pelo. ¿Una cabeza humana? No: era una peluca rubia.
+98:0830|J.B. requisó la peluca.
+98:0831|La luz del ventanal entraba sobre la mesa.
+98:0832|En esta habitación no parecía que fuera a encontrar ninguna pista.
+98:0835|La habitación del doctor Rendell estaba llena de obras de arte. En las paredes había cuadros.
+98:0836|No parecía haber nada útil para la investigación.
+98:0837|J.B. examinó sin prisa lo que había en la habitación. En el cajón del escritorio encontró algo largo y fino envuelto en un paño. Al desenvolverlo, apareció un reluciente bisturí.
+98:0838|J.B. requisó el bisturí como prueba.
+98:0839|Sobre la cama había muñecas. Era la habitación de una mujer joven.
+98:0840|En esta habitación no parecía que fuera a encontrar pistas del caso.
+98:0841|En el escritorio, junto a la ventana, había un portarretratos antiguo. ¿Quién sería ese hombre...? Por alguna razón, la foto llamó la atención de J.B.

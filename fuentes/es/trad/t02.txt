@@ -1,0 +1,76 @@
+# Interrogatorios: Carrington, Ralph, Simon Rendell, Susie McNally, Sherry McDonald
+96:0300|«¡¡E-esto es...!!»
+96:0301|«... ¡Ugh...!»
+96:0304|«N-no lo sé... ¿Qué pasa con el color de los ojos...?»
+96:0305|«E-eso es mío. El verdadero color de mis ojos es...»
+96:0309|«Yo no sé nada...»
+96:0310|«Qué horror. HH Company está a punto de quebrar, ¿eh?»
+96:0314|«Vaya, ¿así que el señor Holding le había pedido dinero a Bill?»
+96:0316|«¿Qué es esto? No lo sé. No tiene nada que ver conmigo.»
+96:0317|«Ese tal Henry Crane murió hace mucho...»
+96:0318|«No lo sé. Lo que está claro es que no he sido yo.»
+96:0319|«Yo no tengo ningún motivo.»
+96:0321|«Si yo no lo hice, ¿cómo voy a saberlo?»
+96:0322|«No lo sé...»
+96:0323|«No lo sé...»
+96:0326|«Soy el hermano de la mujer de la víctima. Odiaba a ese tal Bill. Pero no lo maté. Aquella noche estuve dando vueltas en coche con unos amigos hasta tarde, y ni siquiera vi a Bill.»
+96:0327|«Aquella noche fui en coche con Nick y los demás, pero me escapé a mitad y pasé por el apartamento de Sherry McDonald. Estaba preocupado por ella.»
+96:0328|«Ella odiaba a Bill por lo de su hermana. Me daba miedo lo que pudiera hacer si la dejaba sola. Por eso le guardé la pistola.»
+96:0329|«De verdad que yo no lo hice.»
+96:0330|«Bill era un mal hombre. Janet también fue víctima suya.»
+96:0339|«Ella pensaba matar a Bill con esta pistola...»
+96:0340|«... Nosotros no hemos hecho nada.»
+96:0341|«Esto... lo que tiene aquí es sangre mía.»
+96:0342|«Sherry no ha hecho nada. Esta sangre es de cuando me hice una herida y ella me la limpió.»
+96:0368|«¡Ya le he dicho que no he sido yo!»
+96:0370|«Si lo hubiera hecho yo, no lo habría matado así.»
+96:0371|«De verdad que no lo sé.»
+96:0372|«Después de oír a Sherry, odié a Bill todavía más. Hasta pensé en matarlo de un tiro. Pero antes de que yo hiciera nada, alguien lo mató.»
+96:0373|«Yo no lo hice.»
+96:0375|«Soy el médico de cabecera de los Robbins. Siento no haber dicho que aquella noche fui tarde a casa de mi amigo McBain, pero no tengo nada que ver con este caso.»
+96:0376|«Algo me olía de la relación entre Susie y Bill. Yo quería que Susie fuera feliz. Quería que dejara de ver a alguien como Bill.»
+96:0377|«Pero no tenía ningún motivo para matar a Bill. ¿Qué iba a ganar yo con matarlo? Yo no lo hice.»
+96:0378|«Hace veinte años yo trabajaba en el hospital universitario. Justo entonces murió de una enfermedad Robert McNally. Usamos su cuerpo como cadáver de Henry Crane. Lo siento de veras por la familia McNally.»
+96:0379|«Quería que su hija Susie fuera feliz. Quería que dejara a un hombre como Bill. Fui al cementerio con un bisturí, dispuesto a matarlo. Pero no llegué a usar el bisturí.»
+96:0396|«Esta es una foto del padre de Susie... y el hombre de al lado es...»
+96:0397|«Robert McNally era amigo de Henry Crane... Hace veinte años vino a esta ciudad para ver a Crane. Y aquí murió.»
+96:0398|«N-no lo sé...»
+96:0399|«E-estos son los huesos de Robert McNally...»
+96:0400|«Ese caso... no lo conozco.»
+96:0401|«Yo... no... nada...»
+96:0417|«Yo no soy el culpable.»
+96:0418|«No sé nada del arma.»
+96:0419|«¿Cómo quiere que yo lo sepa?»
+96:0420|«E-eso es...»
+96:0421|«Ugh... ugh...»
+96:0422|«... Un bisturí... sí.»
+96:0423|«Fue... Henry...»
+96:0424|«Soy enfermera de la clínica Rendell. Aquella noche estuve en mi habitación. No sé nada del caso.»
+96:0425|«Sí, salía con Bill. Alguna vez fui a su casa cuando Janet no estaba. Bill me dijo que dejaría a Janet y se casaría conmigo. Pero yo...»
+96:0426|«Es un error pensar que le exigí que se casara conmigo y lo maté. De verdad que no sé nada. Fue Bill, la culpa fue de Bill...»
+96:0427|«Bill me contó lo del Liberty Bank. Pensé que quizá mi padre había sido víctima de un plan horrible. Pero no tuve valor para preguntárselo al doctor Rendell.»
+96:0428|«A estas alturas ya me daba igual. Por eso intenté detener a Bill. Le pedí que lo dejara todo como estaba... Si me hubiera hecho caso, no habría pasado esto... no habría acabado tan mal...»
+96:0430|«... Eso es mío.»
+96:0433|«Yo... no lo sé...»
+96:0434|«Sí, es la peluca que llevaba cuando me veía con Bill. Si alguien me veía sería un problema, así que me hacía pasar por Sherry, su secretaria.»
+96:0436|«Sabía que Fred me quería... Pero yo a quien quería era a Bill... No podía aceptar su amor.»
+96:0445|«Es una foto mía de pequeña. El de las muletas, a la izquierda, es mi padre. Dicen que se lesionó la pierna en la guerra. La del centro soy yo y, a mi lado, un amigo de mi padre, según me decía mi difunta madre.»
+96:0446|«Una vez le enseñé esta foto a Bill. Y Bill me dijo... que mi padre había muerto en lugar de otro.»
+96:0449|«La fecha de este artículo es justo el año en que murió mi padre.»
+96:0465|«Yo no maté a Bill.»
+96:0466|«No tengo ningún motivo para matarlo.»
+96:0467|«No sé nada.»
+96:0468|«Yo no sé nada.»
+96:0469|«No lo sé.»
+96:0470|«Ni siquiera se me había pasado por la cabeza matar a Bill.»
+96:0471|«De verdad que no sé nada.»
+96:0472|«Se lo ruego. Soy inocente. Créame.»
+96:0473|«Soy la secretaria del señor Bill Robbins. Aquel día me encontraba mal y no fui a trabajar. No vi al jefe en todo el día. Yo no soy la culpable.»
+96:0474|«En Nueva York, Bill se casó con mi hermana por su dinero. Al principio parecía que todo iba bien, pero Bill fue metiendo el dinero de mi hermana en sus negocios y, cuando lo gastó todo, la abandonó.»
+96:0475|«Sin dinero, mi hermana le estorbaba, y por lo visto la trató muy mal. Mi hermana se suicidó... Vine aquí para vengarme de Bill. Pero dejé de hacer tonterías.»
+96:0476|«Es verdad. Ralph me convenció y renuncié a hacerlo. Así que de verdad que no maté a Bill.»
+96:0478|«No es mío.»
+96:0486|«Esa es mi pistola.»
+96:0487|«... Mi única hermana, Dorothy, se casó con Bill Robbins en Nueva York. Fue un matrimonio desgraciado. Fue como si ese hombre la hubiera matado. Yo pensaba matarlo con esta pistola.»
+96:0488|«Eso es...»
+96:0489|«Cuando, fuera de mí, cogí la pistola para matar a Bill, Ralph me detuvo. Entonces se disparó sin querer y Ralph resultó herido. La sangre es de aquel momento.»

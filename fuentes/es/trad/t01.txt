@@ -1,0 +1,81 @@
+# Interrogatorios: Janet, Edward, Fred, Tony Holding, Joe Carrington
+96:0085|«Pero Bill me empujó y se marchó... Pensé que seguro que iba a ver a Susie... Y luego resulta que él... ¡De verdad que yo no lo maté!»
+96:0086|«¿Cómo? ¿Que estaba tirado en el dormitorio? Pero... eso no es mío.»
+96:0087|«Seguro que, mientras yo estaba en casa de mis padres, Bill trajo a alguien... y esa persona se lo dejó olvidado...»
+96:0088|«Es el seguro de vida que Bill contrató pensando en mí.»
+96:0089|«Yo no maté a Bill para cobrar el seguro.»
+96:0098|«E-eso es...»
+96:0099|«Yo... en ese momento no era yo misma. Estaba pensando en Bill y en esa mujer y, sin darme cuenta, en la tienda... por eso...»
+96:0102|«El hombre de la derecha... se parece un poco a la cara de mi difunto padre, que mi madre me enseñó hace tiempo...»
+96:0122|«No he sido yo.»
+96:0123|«Yo no tengo ningún motivo para matar a Bill.»
+96:0124|«No lo sé.»
+96:0125|«¿Cómo voy a saberlo yo?»
+96:0126|«Seguro que fue ella. ¡Tiene que ser Susie!»
+96:0127|«Es verdad que guardaba rencor a Bill. Pero era porque lo quería. Yo no lo he matado.»
+96:0128|«Seguro que fue ella quien apuñaló a Bill.»
+96:0130|«¿Por qué tienen que detener al padre de la víctima? ¡Llamen a mi abogado! ¡Me voy a casa! Aquella noche estuve en casa de McBain. No fui a ningún otro sitio.»
+96:0131|«Es cierto que Bill no es mi hijo. Sus padres se suicidaron cuando yo hundí su empresa. Era necesario para que Robbins & Co. creciera. Yo acogí a Bill y lo crie con mis propias manos.»
+96:0132|«No sé si Bill lo sabía, pero siempre me llevaba la contraria, se metía en líos y me daba disgustos. Aun así, ¿por qué iba yo a matar a Bill? ¡Basta ya!»
+96:0133|«Bill... descubrió nuestro secreto de hace veinte años por algo que le contó Berkeley. Y por lo visto creía que nosotros escondíamos el dinero del Liberty Bank. Bill nos amenazó con contarlo todo.»
+96:0134|«Delante de la tumba de Crane, nos miraba con cara de triunfo. Pero en aquel momento yo no pensaba matar a Bill. El que mató a Bill... fue él. Henry Crane...»
+96:0151|«No lo sé... No conozco a ese hombre...»
+96:0153|«E-eso... Yo no sé nada, nada de nada.»
+96:0154|«... Eso... no son los huesos de Henry Crane...»
+96:0155|«N-no sé nada. Yo no sé nada de eso.»
+96:0156|«El caso del Liberty Bank... fue cosa del Red Tie Club... No, eso es...»
+96:0157|«No sé qué es esto.»
+96:0158|«Henry Crane tenía los ojos castaños...»
+96:0159|«No lo sé...»
+96:0163|«La situación de HH Company es desastrosa. Así va a quebrar.»
+96:0167|«¿Así que Holding le había pedido dinero a Bill...?»
+96:0169|«Es cierto que fui socio del Red Tie Club, pero...»
+96:0170|«El caso del Liberty Bank... fue un plan del Red Tie Club... y lo llevamos a cabo.»
+96:0171|«¿Cómo quiere que yo lo sepa?»
+96:0172|«¡No lo sé!»
+96:0173|«¡¿Cómo quiere que yo lo sepa?!»
+96:0174|«No sé nada.»
+96:0175|«N-no lo sé. Yo no sé nada...»
+96:0176|«¡Ugh...!»
+96:0178|«......»
+96:0179|«Soy el hermano de la víctima. Aquella noche fui al cine y volví a casa, nada más. No tengo ningún motivo para matar a Bill. Suéltenme cuanto antes.»
+96:0180|«La verdad es que... después del cine esperé a Bill delante del “Hungry Fisherman”. Lo amenacé con contarle a Janet lo de Susie. Pero Bill me dijo que si quería contarlo, que lo contara, y no me hizo caso.»
+96:0181|«Me enfurecí y me peleé a golpes con Bill. Pero justo después volví a casa. Es la verdad. Créame.»
+96:0182|«¡Yo no he hecho nada!»
+96:0183|«Soy inocente. Lo único que pasa es que quiero a Susie.»
+96:0184|«Esto se lo regalé yo a una persona. Esa persona es... Susie McNally.»
+96:0186|«Bill odiaba los seguros. Por mucho que se lo aconsejaran, nunca quiso hacerse ninguno.»
+96:0190|«Sí, S.M. es... Susie McNally.»
+96:0191|«Quiero a Susie. Pero Susie, con alguien como Bill...»
+96:0220|«No lo sé.»
+96:0221|«Yo sería incapaz de matar a mi hermano.»
+96:0222|«No lo sé.»
+96:0224|«¡No lo sé!»
+96:0225|«Durante mucho tiempo me sentí inferior a Bill. Y le guardé rencor por lo de Susie. Pero no lo maté.»
+96:0227|«No puedo contestar a eso.»
+96:0228|«Soy el presidente de HH Company. Y-yo no sé nada. Déjenme volver a casa.»
+96:0229|«Bill me había prestado dinero. La empresa no iba bien y necesitaba una buena suma. Trabajé todo lo que pude, pero aun así la empresa empezó a hundirse.»
+96:0230|«Aquel día llamé a Bill para pedirle que me ampliara el plazo de devolución. Su respuesta fue muy fría. Así que le pedí que nos viéramos. Pero Bill no se presentó a la hora acordada.»
+96:0231|«Créame. Solo le estoy diciendo la verdad.»
+96:0232|«Yo no he matado a Bill.»
+96:0235|«A Bill lo mataron por el dinero del seguro, se lo digo yo.»
+96:0261|«Sí, esa es la contabilidad de HH Company.»
+96:0262|«Mi empresa... está en peligro.»
+96:0265|«Yo... le devolví el dinero.»
+96:0266|«El culpable es Bill. No paraba de exigirme cosas imposibles. No tuve otro remedio.»
+96:0269|«N-no lo sé. Aquella noche vi a Carrington en el cementerio.»
+96:0270|«No he sido yo.»
+96:0272|«No lo sé.»
+96:0273|«Yo no sé nada. De verdad, créame.»
+96:0274|«Bill me prestó dinero para quedarse con mi empresa. Por sus métodos sucios llegué a pensar en matarlo, pero Bill no se presentó en el lugar acordado. Yo no lo he matado.»
+96:0275|«Yo no lo hice.»
+96:0277|«Yo no sé nada. No tengo ni idea de por qué me han traído aquí.»
+96:0278|«Es verdad que discutí con Bill por la venta del terreno donde está el aparcamiento de Robbins & Co. Bill se acercó a Janet para conseguir ese terreno y me obligó a vendérselo.»
+96:0279|«Discutimos por eso, pero nada más. ¿Por qué iba yo a matar a Bill con mis propias manos? Ni yo, por supuesto, ni mi hija ni mi hijo tenemos nada que ver con este caso.»
+96:0280|«Sí, yo soy Henry Crane. Representamos el crimen perfecto que se planeó en el Red Tie Club. El plan se ejecutó a la perfección y salió bien. Pero ahora, veinte años después, el secreto ha salido a la luz...»
+96:0281|«Maté a Bill en el cementerio y lo llevé hasta cerca de la universidad en el coche de Simon.»
+96:0284|«Es lo más normal del mundo que un marido contrate un seguro grande por la esposa a la que quiere. ¿Qué tiene de raro? Sospechar de Janet es pasarse.»
+96:0294|«No sé nada.»
+96:0295|«Janet no ha hecho nada...»
+96:0298|«¿Q-qué pasa con esta foto?»
+96:0299|«¡No lo sé! ¡No conozco a ese hombre!»

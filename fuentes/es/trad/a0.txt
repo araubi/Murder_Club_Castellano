@@ -1,0 +1,196 @@
+# Menús, lugares, habitaciones, personas, preguntas, temas y pruebas (fichero A0h)
+A0:0001|Salir a investigar
+A0:0002|Ir al laboratorio
+A0:0003|Ir al archivo
+A0:0004|Ir a ver al fiscal
+A0:0005|Ir a interrogatorios
+A0:0006|Cargar partida
+A0:0007|Descansar (guardar)
+A0:0008|Entregar una prueba
+A0:0009|Pedir resultados
+A0:0010|Consultar archivos
+A0:0011|Pedir orden registro
+A0:0012|Pedir orden arresto
+A0:0013|Volver a comisaría
+A0:0014|Tomar declaración
+A0:0015|Enseñar una prueba
+A0:0016|Presionar
+A0:0017|Ir a otro sitio
+A0:0018|Entrar
+A0:0019|Mirar alrededor
+A0:0020|Hablar
+A0:0021|Salir
+A0:0022|Saludar
+A0:0023|Sobre él o ella
+A0:0024|Sobre otros
+A0:0025|Sobre otras cosas
+A0:0026|Llamar a otro
+A0:0027|Enseñar la orden
+A0:0028|Buscar pistas
+A0:0029|Coger algo
+A0:0030|Ir a otra habitación
+A0:0031|Llamar a alguien
+A0:0032|Seguir investigando
+A0:0033|Distrito A
+A0:0034|Distrito B
+A0:0035|Distrito C
+A0:0036|Citar sospechoso
+A0:0037|Ir a otra zona
+A0:0038|Robbins & Co.
+A0:0039|HH Company
+A0:0040|Home Estate A
+A0:0041|Cine Gaslight
+A0:0042|Hungry Fisherman
+A0:0043|Liberty Bank
+A0:0044|Big Burger
+A0:0045|Heart Safe
+A0:0046|Hotel Grand
+A0:0047|Casa B. Robbins
+A0:0048|Casa E. Robbins
+A0:0049|Casa Holding
+A0:0050|Clínica Rendell
+A0:0051|Casa S. Rendell
+A0:0052|Apto. S. Howard
+A0:0053|Biggers Store
+A0:0054|Casa Carrington
+A0:0055|Casa J. McBain
+A0:0056|Apto. Sherry M.
+A0:0057|Igl. St. North
+A0:0058|Cem. Downhills
+A0:0059|Univ.Howlington
+A0:0060|Aparc. Robbins
+A0:0061|Salón
+A0:0062|Dormitorio
+A0:0063|Despacho
+A0:0064|Cocina
+A0:0066|Cuarto Edward
+A0:0067|Cuarto Fred
+A0:0068|Cuarto Pamela
+A0:0069|Invitados
+A0:0072|Cuarto Tony
+A0:0073|Cuarto Michael
+A0:0076|Recepción
+A0:0077|Consulta
+A0:0078|Habitación
+A0:0080|Cuarto Simon
+A0:0081|Cuarto Susie
+A0:0085|Cuarto Joe
+A0:0086|Cuarto Ralph
+A0:0087|Cuarto Janet
+A0:0091|Cuarto James
+A0:0094|Bill Robbins
+A0:0095|M. Carrington
+A0:0096|Edward Robbins
+A0:0097|Fred Robbins
+A0:0098|Kate Holding
+A0:0099|Tony Holding
+A0:0100|Lucy Holding
+A0:0101|Michael Holding
+A0:0102|Joe Carrington
+A0:0103|Janet Robbins
+A0:0104|R. Carrington
+A0:0105|Simon Rendell
+A0:0106|Susie McNally
+A0:0107|Pamela Smith
+A0:0108|Sherry McDonald
+A0:0109|Paul Davis
+A0:0110|Sara Shields
+A0:0111|Wilbur Ford
+A0:0112|James McBain
+A0:0113|Daisy Harnest
+A0:0114|Stanley Howard
+A0:0115|Gregory Raymond
+A0:0116|Robert Osborne
+A0:0117|Nick Goodman
+A0:0118|Manuel Berkeley
+A0:0119|Morton Bradley
+A0:0120|Harrison Turner
+A0:0121|David Campbell
+A0:0122|Marilyn Dennis
+A0:0123|Castony Brown
+A0:0124|Linda Thompson
+A0:0125|Danny Biggers
+A0:0126|Gail Lehman
+A0:0127|Henry Crane
+A0:0128|Robert McNally
+A0:0129|Mark Bread
+A0:0130|Ed Tracy
+A0:0131|Nombre
+A0:0132|Edad
+A0:0133|Domicilio
+A0:0134|Profesión
+A0:0135|Grupo sanguíneo
+A0:0136|Familia
+A0:0137|Aficiones
+A0:0138|Habilidades
+A0:0139|Origen
+A0:0140|Asociaciones
+A0:0141|Noche del crimen
+A0:0142|El Red Tie Club
+A0:0143|El White Club
+A0:0144|El Anemone Club
+A0:0145|Desfalco del banco
+A0:0146|Agresión Downhills
+A0:0147|Incendio de Crane
+A0:0148|El pendiente
+A0:0149|El seguro de vida
+A0:0150|La peluca
+A0:0151|La carta
+A0:0152|La pistola
+A0:0153|El pañuelo
+A0:0154|El origen de Bill
+A0:0155|Su padre
+A0:0156|El matrimonio
+A0:0157|El coche
+A0:0158|La iglesia
+A0:0159|El cuchillo
+A0:0160|El reloj
+A0:0161|La foto
+A0:0162|La tumba
+A0:0163|Los huesos
+A0:0164|El recorte
+A0:0165|Las lentillas
+A0:0166|La libreta
+A0:0167|El bisturí
+A0:0168|Marcha empresa
+A0:0169|¿Algo más?
+A0:0170|¿El culpable?
+A0:0171|¿El motivo?
+A0:0172|¿El arma?
+A0:0173|¿El método?
+A0:0174|Casos sin resolver
+A0:0175|Desfalco Liberty
+A0:0178|Denuncias robo
+A0:0179|Coche
+A0:0180|Reloj
+A0:0181|Cuchillo
+A0:0183|Hombre A
+A0:0184|Hombre B
+A0:0185|Desaparecido
+A0:0186|Ed
+A0:0187|Pendiente
+A0:0188|Póliza seguro
+A0:0189|Peluca
+A0:0190|Carta
+A0:0191|Pistola
+A0:0192|Pañuelo
+A0:0195|Foto
+A0:0196|Huesos
+A0:0197|Recorte prensa
+A0:0198|Lentillas
+A0:0199|Pasaporte
+A0:0200|Bisturí
+A0:0201|Contabilidad
+A0:0202|Libreta banco
+A0:0203|Pagaré
+A0:0204|Lista socios
+A0:0205|El pagaré
+A0:0206|La contabilidad
+A0:0207|Lista de socios
+A0:0208|Cómo lo encontró
+A0:0209|Cementerio
+A0:0210|Información
+A0:0211|Entrada
+A0:0212|Recepción hotel
+A0:0213|Habitación
+A0:0214|Lugar del crimen

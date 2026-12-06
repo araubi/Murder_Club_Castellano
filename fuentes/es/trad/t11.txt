@@ -1,0 +1,93 @@
+# Susie (cont.), Pamela Smith (criada), Stanley Howard (novelista), Danny Biggers (droguería)
+98:0512|«Qué raro. El doctor nunca se había traído a casa un bisturí de la clínica.»
+98:0514|«Es una foto mía de pequeña. Es la única en la que salgo con mi padre.»
+98:0516|«N-no lo sé.»
+98:0518|«Murió de viaje cuando yo tenía cuatro años. Dicen que justo había venido a esta ciudad. Murió de un ataque al corazón.»
+98:0520|«Todavía no pienso casarme. Ahora mismo no hay nadie...»
+98:0522|«Yo no tengo coche.»
+98:0524|«La tumba de mi padre está en esta ciudad. Sí, en el cementerio de Downhills.»
+98:0534|«Inspector, deje de fumar tanto y atrape de una vez al culpable.»
+98:0535|«¿Quiere algo más?»
+98:0536|«Soy Pamela Smith.»
+98:0537|«Tengo 55 años.»
+98:0538|«Soy la criada de esta casa.»
+98:0540|«Vivo sola.»
+98:0541|«Echar las cartas del tarot. Hace un mes le eché las cartas al señor Bill y salió que le venía una desgracia. Y mire si acerté.»
+98:0542|«Tengo el título de comadrona.»
+98:0543|«De Memphis.»
+98:0544|«Nada en especial.»
+98:0545|«Qué tristeza que haya pasado esto. Y el señor, cuánto debe de estar sufriendo.»
+98:0547|«Todavía es joven; ojalá olvide pronto lo que ha pasado y empiece una vida nueva.»
+98:0548|«No me diga que la señora Janet...»
+98:0549|«El señor es un hombre admirable.»
+98:0550|«El señor no es el culpable. ¿Dónde tiene los ojos la policía?»
+98:0551|«El señorito Fred es muy considerado. Si él hereda Robbins & Co., seguro que estará en buenas manos.»
+98:0552|«¡El señorito Fred no es el culpable!»
+98:0553|«Aunque se casó con un Holding, sigue pendiente de su padre y de sus hermanos.»
+98:0555|«Ese hombre parece frívolo; no me fío de él.»
+98:0556|«Ese es capaz de cualquier cosa.»
+98:0557|«Pobre señora Kate, vivir con esa mujer tan caprichosa.»
+98:0559|«No es un mujeriego como otros, pero no hace más que obedecer a su madre. Es un hombre poco fiable.»
+98:0561|«Apenas he hablado con él.»
+98:0562|«¿Ese hombre es el culpable?»
+98:0563|«Es una señora elegante y encantadora.»
+98:0565|«Ese chico odiaba al señor Bill.»
+98:0567|«El doctor Rendell es el médico de cabecera de los Robbins. Su clínica está en el distrito B.»
+98:0568|«¿El doctor ha hecho algo?»
+98:0569|«No me gusta decir estas cosas, pero Susie no es lo que se dice una buena chica. Enseguida intima con cualquiera.»
+98:0573|«Trabaja mucho para ese caprichoso del señor Bill. ¿Sabrá ella de quién fue la culpa de que muriera su hermana?»
+98:0579|«Es amigo del señor.»
+98:0581|«No conozco a esa persona.»
+98:0583|«Ah, alguien con ese nombre vino aquí a ver al señor.»
+98:0585|«El señor y el señorito Fred habían salido. Yo estuve aquí todo el tiempo. Parece que los dos volvieron cuando yo ya dormía.»
+98:0587|«Ese caso no tiene nada que ver con los Robbins.»
+98:0588|«... La verdad es que se sospechó que el culpable de aquello fue el señor Bill. El señor movió hilos en la policía y echó tierra sobre el asunto.»
+98:0589|«Pues será del señorito Fred.»
+98:0591|«Yo no toco nada del cuarto del señor, así que no lo sé.»
+98:0593|«A los veinte años me casé con un compañero de trabajo. Enseguida tuvimos un hijo y éramos felices, pero perdí a mi marido y a mi hijo por una enfermedad... Desde entonces trabajo aquí.»
+98:0595|«Nada... no tengo nada.»
+98:0596|«Yo no sé nada. El señor Bill es el primogénito de los Robbins...»
+98:0597|«No sé nada de casos de antes de que yo llegara a esta ciudad.»
+98:0599|«No tengo nada que contarle.»
+98:0600|«... He oído que hace mucho el señor organizaba una reunión con ese nombre. Hace ya veinte años.»
+98:0607|«Ahora que lo pienso, la noche del crimen llamé a la señora Janet por un asunto y me pareció que había estado llorando. Qué raro.»
+98:0609|«¿Q-qué quiere? No tengo nada que ver con la policía.»
+98:0610|«¿Todavía hay algo más?»
+98:0611|«Stanley Howard.»
+98:0613|«Soy novelista. ¿No ha leído mis obras? “Los confines de la galaxia” pronto será un clásico de la ciencia ficción.»
+98:0615|«Vivo solo, a mi aire.»
+98:0616|«Conducir. Es lo mejor para quitarse el estrés.»
+98:0617|«Entregar siempre los manuscritos a tiempo.»
+98:0618|«Soy de Nueva York. Allí hay demasiado ruido. Para escribir novelas, un sitio de provincias como este es perfecto. Vivo aquí desde hace tres años.»
+98:0619|«Pertenezco a la asociación de escritores de América.»
+98:0620|«No tengo nada que contarle de él. Es verdad que hablamos en el Hungry Fisherman, pero nada más.»
+98:0622|«No sé nada.»
+98:0624|«Nunca lo he visto.»
+98:0626|«Lo he visto varias veces.»
+98:0628|«Me la encuentro a menudo en Biggers Store. Una señora muy guapa.»
+98:0632|«¿Esa entrometida? Las mujeres sin cultura literaria no me interesan.»
+98:0636|«Es el dueño de la inmobiliaria que me buscó este apartamento.»
+98:0640|«Nunca he hablado con él.»
+98:0644|«La enfermera de la clínica Rendell, ¿no? Más de uno va a esa clínica solo por verla. Parece algo fría, pero es una buena mujer.»
+98:0650|«Es el dueño del pub.»
+98:0652|«¿No estaría Bill Robbins enamorado de esa mujer? Siempre parecía muy atento con ella.»
+98:0660|«Después de tomar unas copas en el Hungry Fisherman, volví directo al apartamento.»
+98:0661|«¡Es la verdad! Iba borracho y me acosté enseguida. ¡No sé nada de Bill Robbins!»
+98:0662|«Yo también puedo tener una libreta, ¿no? ¿Y q-qué pasa con eso?»
+98:0663|«Firmé un contrato con una editorial. Por eso me entró dinero. ¡E-es verdad, inspector, créame!»
+98:0664|«¿Un cuchillo? No sé nada.»
+98:0666|«¿Hubo un caso así? No lo recuerdo.»
+98:0668|«Y-yo no he robado... ningún coche...»
+98:0670|«Me da vergüenza decirlo, pero mi mujer me dejó. Yo vivo para el arte; teníamos formas de vivir distintas.»
+98:0682|«No, nada en especial.»
+98:0684|«Vaya, ¿es usted policía?»
+98:0685|«¿Quiere preguntarme algo?»
+98:0686|«Me llamo Danny Biggers.»
+98:0687|«Tengo 60 años.»
+98:0688|«Llevo esta droguería.»
+98:0690|«Mi mujer y una hija que ya está casada.»
+98:0691|«La pesca. Voy a menudo al río Liberty; allí hay un buen sitio.»
+98:0692|«Pues, después de tantos años en este negocio, por lo que compra la gente uno se imagina más o menos cómo vive de verdad.»
+98:0694|«No tengo.»
+98:0695|«Ah, el primogénito de los Robbins, el que mataron. Parecía de los que sacrificarían a cualquiera con tal de sacar provecho.»
+98:0697|«La joven señora venía a veces a comprar, pero para estar recién casada siempre tenía cara triste.»

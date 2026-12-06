@@ -1,0 +1,108 @@
+# Edward (cont.), Michael Holding, Joe Carrington, Paul Davis
+97:0157|«No sé qué es eso.»
+97:0158|«Yo no sé nada...»
+97:0159|«¿De qué me habla?»
+97:0161|«Robbins & Co. es una empresa excelente. Su situación es muy estable.»
+97:0163|«Pues no recuerdo ese caso.»
+97:0164|«No tengo nada que contarle. Váyase de una vez. Tengo trabajo.»
+97:0165|«Vaya, no me acuerdo de eso...»
+97:0166|«... ¿Y qué pasa con eso...?»
+97:0167|«¿Para qué me pregunta eso a mí? No sé nada.»
+97:0168|«Qué policía más pesado. Déjeme en paz, váyase.»
+97:0169|«Bill es mi hijo. ¿Qué pasa con eso?»
+97:0170|«... No tengo nada que decir.»
+97:0171|«Mi mujer, Helen, murió de una enfermedad. Hace ya veinte años.»
+97:0177|«No, nada. Lo que quiero es que la policía detenga al culpable de una vez.»
+97:0179|«Inspector, ¿desea algo?»
+97:0180|«¿Desea algo más?»
+97:0181|«Me llamo Michael Holding.»
+97:0182|«Tengo 30 años.»
+97:0183|«Soy el director general de esta empresa.»
+97:0184|«Del grupo A.»
+97:0185|«Mi padre, Tony; mi madre, Lucy, y mi mujer, Kate.»
+97:0186|«Me apasiona coleccionar sellos. Y también la equitación.»
+97:0187|«Lo de cortar el césped del jardín, déjemelo a mí.»
+97:0188|«Nací en Ohio.»
+97:0189|«Soy socio del “White Hawk Club”.»
+97:0190|«Desde que me casé con Kate, me echó muchas veces una mano. Era algo prepotente, pero se podía contar con él.»
+97:0192|«Llevaba muy poco tiempo casada y ya es viuda. Es una pena.»
+97:0194|«Mi suegro es un hombre difícil; no me llevo bien con él.»
+97:0196|«Fuimos juntos a la universidad. Es buen chico, pero no tiene el carácter de Bill y le falta empuje. Siempre le digo que se busque novia de una vez. Parece que hay alguien que le gusta.»
+97:0197|«No creo que Fred sea capaz de matar a nadie.»
+97:0198|«Nos casamos hace dos años. Nos conocimos porque nos presentó Bill. Es la mejor esposa del mundo.»
+97:0200|«Mi padre entró en la familia al casarse, y lleva esta empresa heredada del padre de mi madre. Últimamente el sector está muy difícil y lo estamos pasando mal.»
+97:0201|«Que mi padre matara a Bill es un error. Investíguenlo bien.»
+97:0202|«Es mi madre.»
+97:0206|«Nunca he visto al padre de Janet.»
+97:0208|«Nunca he hablado con él.»
+97:0210|«Es el hermano de Janet, ¿no? Por lo visto Bill no le caía nada bien.»
+97:0212|«Es el médico de la clínica que hay cerca de casa.»
+97:0213|«¿No me diga que el doctor es el culpable?»
+97:0214|«Es la enfermera del doctor Rendell. Es muy guapa. La verdad es que es mi tipo.»
+97:0215|«No creo que esa mujer sea capaz de matar a nadie.»
+97:0216|«Es la asistenta de los Robbins. Ha sido casi como una madre para Fred.»
+97:0218|«Es una mujer muy capaz. Por lo visto llevaba toda la agenda de trabajo de Bill.»
+97:0222|«No lo sé.»
+97:0224|«No la trato mucho, así que no lo sé.»
+97:0228|«No conozco a esa persona.»
+97:0230|«Estaba en casa. Siempre vuelvo directamente a casa al terminar de trabajar.»
+97:0232|«¿Un pagaré? ¿De qué me habla? No sé nada.»
+97:0234|«¿La contabilidad? No conozco los detalles de la gestión. De todo eso se encarga mi padre.»
+97:0236|«¿Nuestra empresa? No lo sé muy bien, pero supongo que va tirando.»
+97:0238|«Es un club de equitación. Bill era el presidente. Bonito nombre, ¿verdad? Dicen que antes había en la ciudad un “Red Tie Club”, así que decidimos que el nuestro sería blanco.»
+97:0240|«Ah, sí, hubo un caso así. Una vez Bill dijo que conocía al culpable. Yo le dije: “No serás tú, ¿verdad?”.»
+97:0242|«Sí, con Kate me va muy bien. Me alegro mucho de haberme casado con ella.»
+97:0244|«¿El coche? Llevo un Mercedes blanco.»
+97:0246|«Mi madre conocía ese nombre.»
+97:0252|«No tengo nada especial que contarle. Bueno, ánimo con la investigación. Kate está muy preocupada.»
+97:0254|«¿Qué quiere de mí un policía?»
+97:0255|«Estoy muy ocupado. Sea breve, por favor.»
+97:0256|«Me llamo Joe Carrington.»
+97:0257|«Tengo 49 años.»
+97:0258|«Me dedico a la compraventa de inmuebles.»
+97:0259|«Del grupo AB.»
+97:0260|«Mi mujer, Martha; mi hija Janet y mi hijo Ralph.»
+97:0261|«Leer tranquilo a solas. Me gustan las novelas de misterio.»
+97:0262|«Tengo el título de tasador inmobiliario.»
+97:0263|«Nací en Pensilvania. Llegué a esta ciudad hace cinco años. Antes vivía en Boston.»
+97:0264|«No me gusta entrar en grupos. No pertenezco a ninguno.»
+97:0265|«Era un hombre caprichoso. Era el marido de mi hija, pero morir así es lo que se buscó.»
+97:0267|«Yo me oponía a esa boda, pero a Janet la engañaron las palabras dulces de ese hombre y no me hizo caso. Si llego a saber que acabaría así, me habría opuesto más.»
+97:0268|«Mi hija no es la culpable.»
+97:0269|«No me gusta la gente prepotente. No tengo trato con él.»
+97:0271|«No lo conozco bien.»
+97:0273|«No tengo nada que contarle.»
+97:0275|«Dicen que HH Company lo está pasando mal desde que llegaron las grandes marcas de cosméticos. El señor Holding debe de tener muchos problemas.»
+97:0276|«He oído que lo han detenido...»
+97:0277|«Nunca lo he visto.»
+97:0279|«Pues no lo sé.»
+97:0283|«Es muy buena esposa. Cuida mucho de la familia.»
+97:0285|«Está en una edad difícil, pero intento cuidar la relación entre padre e hijo para que me cuente todo.»
+97:0286|«Ralph no ha hecho nada.»
+97:0287|«Tengo buena salud y no necesito médicos. No tengo trato con él.»
+97:0291|«Lo he visto varias veces, pero no tengo nada especial que contarle.»
+97:0293|«Pues no conozco a esa persona.»
+97:0299|«No tengo trato con esa persona.»
+97:0301|«Pues no lo sé.»
+97:0303|«No lo conozco. Nunca lo he visto.»
+97:0305|«Aquella noche había quedado aquí con un cliente por un inmueble, pero no se presentó a la hora acordada. Esperé hasta las diez, me rendí y volví a casa.»
+97:0306|«... No le estoy mintiendo. Bueno, volví a las diez... no, quizá eran las once.»
+97:0307|«No lo sé...»
+97:0308|«Eso no es mío...»
+97:0309|«No tengo ninguna pistola.»
+97:0311|«¿Un seguro? No sé nada.»
+97:0313|«Gracias a Dios, vamos tirando sin grandes lujos.»
+97:0315|«Es que yo no vivo aquí desde hace tanto, así que no sé nada de eso.»
+97:0316|«No tengo nada que decir.»
+97:0317|«No tengo ni idea de qué me habla.»
+97:0319|«No sé absolutamente nada.»
+97:0321|«Martha y yo estamos casados en segundas nupcias. La conocí cuando estaba solo tras perder a mi mujer por una enfermedad. Los chicos no son de mi sangre, pero nos llevamos bien. Creo que hice muy buena boda.»
+97:0322|«No sé nada del primer marido de Martha. Ella no quiere hablar de él y yo no pienso obligarla.»
+97:0323|«Yo no conduzco.»
+97:0327|«Ahora que lo dice, al volver a casa después del trabajo vi al señor Holding. Parecía tener mucha prisa.»
+97:0329|«Sí, ¿qué desea?»
+97:0330|«¿Quiere preguntarme algo más?»
+97:0331|«Me llamo Paul Davis.»
+97:0332|«Tengo 38 años.»
+97:0333|«Llevo diez años con este local.»
+97:0334|«Del grupo 0.»

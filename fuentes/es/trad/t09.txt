@@ -1,0 +1,101 @@
+# Fred (cont.), Kate Holding, Tony Holding, Lucy Holding
+98:0121|«Está en casa desde que murió mi madre. Ha sido como una madre para mí.»
+98:0123|«Es la secretaria de mi hermano.»
+98:0129|«Es un amigo de mi padre.»
+98:0133|«Nunca he oído ese nombre.»
+98:0135|«Aquella noche fui solo al cine. Creo que terminó hacia las once. Después volví directo a casa. ¿Qué cine? El “Gaslight Theater”, en el distrito A.»
+98:0136|«Ah, es verdad: al salir del cine di una vuelta en coche por ahí. Cosa de una hora. Sí, se me había olvidado por completo.»
+98:0137|«Cartas escribe cualquiera.»
+98:0138|«... Sí, es verdad que escribí la carta. Pero ¿qué tiene eso que ver con el caso?»
+98:0139|«¿Un pendiente? Pues no sé, ¿no será de Janet?»
+98:0141|«¿Un pagaré? Pues no sé nada.»
+98:0143|«Yo no sé nada.»
+98:0145|«¿Un recorte de periódico? Lo guardaría mi padre.»
+98:0147|«Es una asociación de jóvenes de la ciudad.»
+98:0149|«Pues no conozco ese caso.»
+98:0151|«Hay alguien con quien me gustaría casarme, pero...»
+98:0153|«Sí, llevo un Ford rojo.»
+98:0157|«No, nada en especial. Últimamente apenas hablaba con Bill.»
+98:0159|«¿Investigando el caso? Gracias por su trabajo.»
+98:0160|«¿Desea algo más?»
+98:0161|«Soy Kate Holding.»
+98:0162|«Tengo 24 años.»
+98:0163|«No trabajo.»
+98:0165|«Vivo con mi marido, Michael, y con sus padres.»
+98:0166|«Me gustan las manualidades. Hago patchwork.»
+98:0167|«Antes de casarme era educadora infantil.»
+98:0169|«Soy socia del “Anemone Club”.»
+98:0170|«Todavía no me creo que hayan matado a mi hermano. Había quien hablaba mal de él, pero conmigo era muy cariñoso.»
+98:0172|«Pobrecilla, qué golpe tan duro. En el funeral de Bill estaba fuera de sí y no paraba de llorar.»
+98:0173|«No puedo creer que Janet sea la culpable.»
+98:0174|«Es testarudo, pero es un buen padre. Eso sí, no se entendía muy bien con Bill y a veces discutían por la gestión de la empresa.»
+98:0175|«Inspector, decir que mi padre es el culpable es pasarse.»
+98:0176|«Trabaja en HH Company. Puede que pronto se case.»
+98:0177|«Sé que Fred discutía con Bill por lo de Susie. Pero Fred no es de los que matan a nadie.»
+98:0180|«Hoy ha vuelto a casa porque se encontraba mal.»
+98:0181|«¿Es verdad que mi suegro mató a Bill?»
+98:0182|«Es una persona que dice las cosas claras.»
+98:0184|«Es un poco débil de carácter, pero es un marido cariñoso. Hoy ha ido a la oficina.»
+98:0186|«Apenas he hablado con el padre de Janet. Cuando nos vemos, casi nunca hablamos.»
+98:0188|«Es una persona callada y de aspecto tranquilo.»
+98:0190|«No lo he visto desde la boda de Bill.»
+98:0192|«El tío Simon es el médico de cabecera de los Robbins.»
+98:0194|«Es la enfermera que trabaja con el doctor Simon desde hace tres años. He oído que es hija de un conocido del doctor.»
+98:0196|«Está en esa casa desde que yo era pequeña. Sabe todo lo que pasa en casa de los Robbins.»
+98:0198|«Es la secretaria de mi hermano. Me han dicho que vive sola en un apartamento cerca del “Howlington College”.»
+98:0199|«¿Esa mujer mató a mi hermano?»
+98:0202|«No conozco a esa persona.»
+98:0204|«Es amigo de mi padre desde jóvenes. Incluso mi testarudo padre se relaja del todo con él.»
+98:0210|«Aquel día estuve todo el tiempo en casa.»
+98:0212|«Pues no entiendo nada de los negocios.»
+98:0214|«Es un grupo de mujeres de la zona que preside mi suegra.»
+98:0216|«Nada... Yo no sé nada...»
+98:0217|«La verdad es que... Bill no era hijo de verdad de mi padre. Dicen que sus verdaderos padres eran clientes de la empresa de mi padre. Murieron cuando Bill era pequeño y mi padre lo acogió.»
+98:0218|«Sí, me alegro mucho de haberme casado con Michael.»
+98:0232|«Aquella noche oí a alguien abrir la puerta y salir de esta casa. Creo que serían las diez y media. Me tiene muy preocupada...»
+98:0234|«Vaya, así que usted es el inspector.»
+98:0235|«Yo no sé nada.»
+98:0236|«Me llamo Tony Holding.»
+98:0237|«Tengo 58 años.»
+98:0238|«Soy el presidente de “HH Company”.»
+98:0240|«Mi mujer, Lucy; mi único hijo, Michael, y mi nuera, Kate.»
+98:0241|«Escuchar música clásica tomando un brandy con calma.»
+98:0242|«Tengo licencia para pilotar yates.»
+98:0243|«Nací en Ohio. Llevo quince años en esta ciudad.»
+98:0244|«Pertenezco a la asociación de comerciantes de la ciudad.»
+98:0245|«Lo siento muchísimo. Nos veíamos de vez en cuando; era joven, pero muy hábil.»
+98:0247|«No conozco bien a la mujer de Bill.»
+98:0249|«El señor Robbins es un hombre admirable. Un empresario que siempre ha contribuido a esta ciudad.»
+98:0251|«Trabaja en nuestra empresa. Es alegre y buena persona, pero no vale para el trabajo como Bill.»
+98:0253|«Es una nuera muy amable. Se lleva bien hasta con mi mujer, que es una gruñona.»
+98:0257|«Que quede entre nosotros, pero es una entrometida y una charlatana.»
+98:0259|«Quizá porque su madre lo mimó demasiado, es un hijo poco fiable. Ojalá fuera algo más responsable.»
+98:0261|«Pues nunca he hablado con él.»
+98:0263|«No lo conozco bien.»
+98:0267|«Dicen que es un médico muy bueno.»
+98:0269|«Una vez la vi con Bill en una zona de copas de la ciudad.»
+98:0271|«Ese hombre no me cae bien. Apenas he hablado con él.»
+98:0273|«Es la secretaria de Bill. Siempre estaba con él.»
+98:0279|«Es el dueño del “Gaslight Theater”. Muy hábil para los negocios.»
+98:0281|«Nunca he visto a esa persona.»
+98:0285|«Aquella noche estuve todo el tiempo en esta casa. No salí a ningún sitio.»
+98:0286|«Sí... es verdad que aquella noche salí. Había quedado con alguien. ¿Con quién? ... E-eso es...»
+98:0287|«Ah, eso. No es nada.»
+98:0288|«¿Y-y qué pasa con la contabilidad?»
+98:0289|«Yo no tengo deudas.»
+98:0290|«¡N-no lo sé! ¡Yo no le he pedido dinero a nadie!»
+98:0291|«Va tirando. Nuestra empresa tiene una gestión sólida.»
+98:0292|«¡Ya le he dicho que el negocio va bien!»
+98:0293|«Es la primera vez que oigo hablar de ese caso.»
+98:0295|«¿Qué es eso?»
+98:0297|«No conozco ese caso.»
+98:0299|«Entré en la familia al casarme. HH Company la fundó el padre de mi mujer, así que con ella tengo que andarme con cuidado.»
+98:0301|«Llevo un BMW negro.»
+98:0307|«No debería decirlo, pero Bill tenía muchos líos de faldas. Creo que este caso tiene algo que ver con eso.»
+98:0310|«Yo no tengo nada que deba investigar la policía.»
+98:0311|«Soy Lucy Holding.»
+98:0312|«¡Vaya, preguntarle la edad a una dama! Qué falta de educación. Tengo 52 años.»
+98:0313|«Soy la presidenta de honor de “HH Company”.»
+98:0315|«Mi marido, Tony; mi hijo, Michael, y Kate.»
+98:0316|«El baile y el golf.»
+98:0317|«Canto muy bien. De joven quise ser cantante.»

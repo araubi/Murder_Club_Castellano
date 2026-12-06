@@ -1,0 +1,119 @@
+# Nick (cont.), Manuel Berkeley, Harrison Turner (Heart Safe); casas de Bill, Edward, Holding, Rendell, Howard, Biggers; Fred
+97:0757|«Llevo un Honda blanco.»
+97:0759|«Es la primera noticia que tengo de ese caso.»
+97:0777|«Ahora que lo dice, aquella noche Ralph dijo que tenía algo que hacer y se fue antes. Lo dejamos cerca de la universidad hacia las diez.»
+97:0779|«Sí, ¿qué desea?»
+97:0780|«Soy un turista honrado. No he hecho nada para tener problemas con la policía.»
+97:0781|«Me llamo Manuel Berkeley.»
+97:0782|«Tengo 48 años.»
+97:0783|«Soy un turista de Brasil.»
+97:0785|«Tengo mujer e hijos.»
+97:0786|«Viajar.»
+97:0787|«Nada en especial.»
+97:0788|«De Brasil.»
+97:0789|«Ninguno.»
+97:0790|«Lo vi en el periódico. Dicen que hubo un asesinato en esta ciudad. ¿Todavía no han encontrado al culpable...?»
+97:0794|«¿Cómo quiere que yo lo sepa?»
+97:0800|«¿Quién es esa persona?»
+97:0802|«Nunca lo he visto.»
+97:0806|«No lo sé. ¿Cómo voy a conocer yo, que soy turista, a la gente de aquí?»
+97:0808|«No conozco a esa persona.»
+97:0812|«No tiene nada que ver conmigo.»
+97:0816|«Nunca lo he visto.»
+97:0818|«Yo no sé nada.»
+97:0822|«¿Quién es esa persona?»
+97:0824|«No lo sé. Yo no sé nada.»
+97:0826|«Ni siquiera he oído ese nombre.»
+97:0828|«.........»
+97:0830|«Estaba en mi habitación.»
+97:0831|«... Es verdad que salí por la noche. Pero no tengo nada que ver con el caso. Solo di un paseo. Créame.»
+97:0832|«N-no lo sé...»
+97:0833|«Yo no he... nada...»
+97:0834|«Yo no... no he hecho nada...»
+97:0852|«No tengo nada que contarle a la policía. Solo soy un turista.»
+97:0854|«¿Qué quiere? Yo no tengo nada que ver con usted.»
+97:0855|«Me gano la vida honradamente. Si la policía entra y sale de aquí, no hay quien haga negocio.»
+97:0856|«Me llamo Harrison Turner.»
+97:0857|«Tengo 35 años.»
+97:0858|«Tengo una agencia de seguros.»
+97:0860|«Mujer y un hijo.»
+97:0861|«El submarinismo.»
+97:0862|«Nada en especial.»
+97:0863|«De Dallas.»
+97:0864|«Pertenezco a la asociación de agentes de seguros.»
+97:0865|«Lo vi en el periódico. Qué peligroso está todo.»
+97:0867|«Sí, su esposa firmó un contrato. Y justo después de firmarlo pasa esto: menudo lío. Nosotros también lo estamos investigando.»
+97:0869|«Una vez fui a venderle un seguro y me dijo que no. Por lo visto odiaba los seguros.»
+97:0875|«Es el presidente de HH Company. Tiene contratado un seguro de daños. Por cierto, dicen que su nuevo perfume, “Aroma de cítricos”, no se vendió nada.»
+97:0879|«Tiene contratado un seguro familiar. Es un buen padre de familia.»
+97:0881|«Conozco a los de Home Estate. Les hice un seguro contra incendios.»
+97:0887|«El doctor Rendell también es cliente nuestro: un seguro de vida. Sí, la beneficiaria es la señorita Susie McNally.»
+97:0889|«No lo conozco.»
+97:0895|«Es el dueño del pub, ¿no?»
+97:0897|«Claro que la conozco. Yo también soy fan suya.»
+97:0905|«Aquel día fui a la ciudad de al lado a cerrar un contrato de seguro y volví aquí hacia las once de la noche. Estaba tan cansado que me dio pereza ir a casa y dormí aquí.»
+97:0907|«La esposa del señor Robbins vino a firmar el contrato. Hará cosa de un mes. Me dijo que él ya había dado su conformidad.»
+97:0909|«Va tirando.»
+97:0911|«Yo no voy a esas reuniones. Son cosa de los hijos de los empresarios.»
+97:0913|«No sé nada de ese caso.»
+97:0927|«Ahora que lo pienso, la noche del crimen vi al señor Robbins; no al hijo que mataron, sino al padre. Fue cerca de la iglesia. Iba andando con otra persona.»
+97:0929|El gerente miraba fijamente a J.B.
+97:0933|Era una habitación muy limpia.
+98:0014|J.B. llegó a la casa de la víctima, Bill Robbins.
+98:0015|El césped del jardín estaba muy bien cuidado.
+98:0016|J.B. salió de la casa.
+98:0017|«¿Quién es? Ah, es usted de la policía.» Un hombre joven salió a recibir a J.B.
+98:0018|«Ah, es el inspector. Pase.»
+98:0024|J.B. estaba ante la mansión de Edward Robbins, el padre de la víctima.
+98:0025|Era una mansión magnífica y llena de distinción.
+98:0026|J.B. salió de la gran mansión.
+98:0027|«¿Quién es? Vaya, es usted de la policía.» Salió una mujer de mediana edad.
+98:0028|«¿Qué desea?»
+98:0034|J.B. estaba ante la casa de los Holding, la familia política de la hermana de Bill.
+98:0035|Era una zona residencial tranquila.
+98:0036|J.B. salió de la casa.
+98:0037|«¿Quién es? Ah, es usted de la policía.» Salió una mujer joven.
+98:0038|«¿Desea algo?»
+98:0044|J.B. estaba ante la clínica Rendell.
+98:0045|El edificio blanco de la clínica brillaba con frialdad.
+98:0046|J.B. salió de la clínica.
+98:0047|«Vaya, es usted, inspector Harold.» Salió un médico con bata blanca.
+98:0048|«¿Qué ocurre?»
+98:0054|J.B. llegó a casa del doctor Rendell.
+98:0055|Delante de la casa había un coche azul aparcado.
+98:0056|J.B. salió de casa de los Rendell.
+98:0057|«¿Quién es? ¿Es usted de la policía...?» Salió una mujer joven.
+98:0058|«¿Qué ocurre...?»
+98:0064|J.B. llegó a un bloque de apartamentos en plena zona residencial.
+98:0065|Era una zona residencial tranquila.
+98:0066|J.B. salió del apartamento de Stanley Howard.
+98:0067|«¿Qué quiere?» Salió un hombre de mirada inquieta.
+98:0068|«¿Usted otra vez?» Howard salió con mala cara.
+98:0074|J.B. estaba ante una droguería.
+98:0075|Había un letrero que decía «Biggers Store».
+98:0076|J.B. salió de la tienda.
+98:0077|«Bienvenido.» Salió el dueño de la tienda.
+98:0079|La tienda estaba llena de artículos.
+98:0084|«Vaya, así que usted es el nuevo inspector.»
+98:0085|«¿Todavía quiere algo?»
+98:0086|«Soy Fred Robbins. Desde lo que pasó, Janet está en casa de sus padres, así que yo cuido de la casa.»
+98:0088|«Trabajo en una empresa de cosméticos del distrito A llamada “HH Company”.»
+98:0090|«Mi padre, Edward; mi hermano Bill, al que mataron; mi hermana Kate, que está casada, y Pamela, que es como de la familia.»
+98:0091|«El tenis.»
+98:0092|«Tengo la licencia de conducción de categoría A.»
+98:0095|«Estoy conmocionado. Todavía no me creo que hayan matado a mi hermano. Inspector, atrape al culpable cuanto antes.»
+98:0097|«Desde lo que pasó está en casa de sus padres, los Carrington, en el distrito C. Me han dicho que está muy afectada y que vive como una enferma.»
+98:0098|«No puedo creer que ella sea la culpable.»
+98:0099|«Mi padre es muy trabajador y muy estricto. Antepone el trabajo a la familia.»
+98:0101|«........»
+98:0103|«Está casada con un Holding y vive aquí cerca. Es una hermana que quería mucho a su hermano.»
+98:0105|«Es el presidente de la empresa donde trabajo.»
+98:0106|«No sabía que el presidente le había pedido dinero a Bill.»
+98:0107|«Es la mujer del presidente. No la conozco mucho.»
+98:0109|«Somos amigos desde la universidad. Está casado con mi hermana.»
+98:0111|«Por lo visto se oponía a la boda de Bill y Janet; con nosotros apenas tiene trato.»
+98:0112|«¿Es verdad que el señor Carrington podría ser el culpable?»
+98:0113|«Es la madre de Janet.»
+98:0115|«Es el hermano de Janet.»
+98:0117|«Es un viejo amigo de mi padre. A Bill y a mí nos conoce desde que éramos bebés.»
+98:0119|«Es la enfermera de la clínica Rendell; una mujer muy guapa. Una persona encantadora.»

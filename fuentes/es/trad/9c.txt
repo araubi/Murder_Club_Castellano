@@ -1,0 +1,30 @@
+# Mensajes de los módulos C770h (fichero 9Ch): cargar/guardar, estado de la investigación, consejos de Jud, informe inicial
+9C:0006|¿Cargar la investigación guardada?
+9C:0007|1...SÍ                2...NO
+9C:0008|Buen trabajo por hoy.
+9C:0009|¿Guardar la investigación?
+9C:0010|¿Ver cómo va la investigación?
+9C:0011|[ Investigación ]
+9C:0012|Pruebas                                   pt
+9C:0013|Preguntas                                 pt
+9C:0014|Interrogatorios                           pt
+9C:0015|Información                               pt
+9C:0016|Avance                                    pt
+9C:0017|Tiempo          :     :    
+9C:0018|Mensaje de Jud Gregory
+9C:0019|Cien veces al lugar de los hechos. Ve a todos los sitios a los que puedas ir. Habla con toda la gente que puedas.
+9C:0020|La investigación acaba de empezar. La información se consigue pateando la calle, J.B.
+9C:0021|J.B., ordena lo que te han contado los implicados. En algún sitio tiene que haber una contradicción.
+9C:0022|¿No estarás un poco atascado? En esos casos, cambia de aires.
+9C:0023|¿Dónde está la pasión que tenías cuando trabajábamos juntos? J.B., no te rindas.
+9C:0024|Ya sé que quieres atrapar pronto al culpable, pero las prisas son malas. Así no verás ni lo que tienes delante.
+9C:0025|J.B., parece que empiezas a ver por dónde resolver el caso. Ánimo.
+9C:0026|Encontrar la verdad entre tanta información enrevesada es difícil, pero tú puedes hacerlo.
+9C:0027|Ya casi has resuelto el caso. Necesitas constancia y un razonamiento agudo.
+9C:0028|J.B., ya tienes un sospechoso. Asegura bien las pruebas y acorrala al culpable.
+9C:0029|Pon la cinta en la grabadora
+9C:0030|de datos.
+9C:0031|Terminado.
+9C:0032|Guardando en la S-RAM.
+9C:0033|Error. No se ha podido hacer.
+9C:0034|Día 8, hacia la 1:00 de la madrugada: en el aparcamiento cercano a la puerta de servicio del Howlington College se halla un cadáver de varón dentro de un coche. Causa de la muerte: hemorragia por varias puñaladas en la espalda. La víctima es Bill Robbins, 34 años, presidente de Robbins & Co. La investigación avanza con dificultad...

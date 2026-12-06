@@ -1,0 +1,55 @@
+# Janet (cont.); registros: casa de Carrington, de McBain, apartamento de Sherry; universidad y cementerio
+99:0723|«Es la secretaria de Bill.»
+99:0727|«No lo sé...»
+99:0729|«Es amigo de mi suegro.»
+99:0735|«Aquel día... estuve todo el tiempo en casa. Esperé a que Bill volviera hasta medianoche, pero me quedé dormida sin darme cuenta. Luego... me despertó una llamada de la policía...»
+99:0736|«No fui a ningún sitio y no vino nadie. Estuve sola todo el tiempo.»
+99:0737|«¿Un seguro de vida? ¿De qué me habla?»
+99:0738|«Estoy agotada... Hablemos en otro momento, por favor.»
+99:0741|«Yo no lo sé.»
+99:0743|«¿Un pendiente? Yo no tengo.»
+99:0745|«Conocí a Bill cuando vino a la oficina de mi padre buscando un terreno. Era un hombre maravilloso: amable, maduro... Me enamoré perdidamente y pensé que no había otro como él.»
+99:0746|«Nuestra vida juntos era... feliz...»
+99:0747|«Dicen que el verdadero padre de Ralph y mío murió de una enfermedad cuando éramos bebés. No queda nada suyo. Cuando mi madre se volvió a casar, tiró todos los recuerdos.»
+99:0748|«Recuerdo vagamente la cara de mi padre de una foto que vi una vez.»
+99:0749|«Bill nunca me contó nada.»
+99:0751|«Entré porque Kate me animó.»
+99:0753|«¿U-un cuchillo? No sé nada.»
+99:0757|«N-nada en especial...»
+99:0759|La habitación estaba muy ordenada.
+99:0760|No encontró ninguna pista.
+99:0763|La cama del matrimonio tenía una colcha acolchada hecha a mano.
+99:0764|De momento no veía nada que pudiera servir de pista.
+99:0765|J.B. registró la habitación a fondo. Entre el equipaje de debajo de la cama apareció una cajita. Dentro había unas lentillas azules.
+99:0766|J.B. se guardó con cuidado las pequeñas lentillas en el bolsillo.
+99:0767|Como buena habitación de estudiante, había un montón de cosas tiradas de cualquier manera.
+99:0768|No había nada que pareciera relacionado con el crimen.
+99:0769|Al registrar el armario, apareció una pistola.
+99:0770|J.B. envolvió la pistola en un pañuelo para no dejar huellas.
+99:0771|La habitación de Janet seguía como antes de casarse.
+99:0772|Junto a la almohada había un frasco de tranquilizantes.
+99:0773|En el cajón de la cómoda donde estaba la lámpara encontró algo que parecía un contrato metido en un sobre. Era la póliza del seguro de vida de Bill Robbins.
+99:0774|J.B. cogió los papeles.
+99:0775|Era la habitación de invitados de los Carrington.
+99:0776|Lo registró todo, pero no apareció nada.
+99:0779|La cocina estaba llena de luz.
+99:0783|Era una sala amplia con una gran chimenea.
+99:0784|Todavía no había encontrado nada relacionado con el caso.
+99:0787|En la habitación había muebles lujosos.
+99:0788|En la habitación no encontró nada parecido a una pista.
+99:0789|J.B. encontró en el armario algo parecido a un cuaderno. En la tapa ponía «Lista de socios del Red Tie Club».
+99:0790|J.B. cogió aquel valioso documento.
+99:0791|La habitación estaba ordenada con cuidado femenino.
+99:0792|En esta habitación no había nada parecido a una pista.
+99:0795|El dormitorio era luminoso.
+99:0796|No encontró ninguna pista.
+99:0797|En un cajón del tocador apareció algo increíble: un pañuelo manchado de sangre.
+99:0798|J.B. requisó el pañuelo como prueba.
+99:0799|Allí estaba el vigilante.
+99:0803|Allí estaba el profesor de la universidad.
+99:0807|El lugar ya estaba limpio y no quedaba rastro del terrible suceso de hacía unos días.
+99:0808|J.B. encendió un cigarrillo y dio una calada. ¿Dónde estaba el verdadero escenario del crimen...? Aquí no quedaba ninguna pista.
+99:0815|Allí estaban las tumbas de Henry Crane y de Robert McNally.
+99:0816|¿Estaría aquí la clave para resolver el caso?
+99:0817|J.B. tomó una medida drástica: con unos operarios, hizo exhumar las dos tumbas. Y, sorprendentemente, en la de Henry Crane había huesos, pero la de Robert McNally estaba vacía...
+99:0818|J.B. recogió los huesos de la tumba de Crane.

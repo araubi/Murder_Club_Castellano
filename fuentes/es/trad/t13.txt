@@ -1,0 +1,119 @@
+# Casa de Howard; distrito C: Carrington, McBain, apartamento de Sherry, iglesia, cementerio, universidad, aparcamiento; Martha; Ralph
+98:0842|J.B. se guardó la foto en el bolsillo.
+98:0843|Para ser la habitación de un hombre que vive solo, estaba muy ordenada.
+98:0844|El televisor y el vídeo parecían recién comprados. J.B. registró la habitación, pero no había nada relacionado con el caso.
+98:0847|Sobre la mesa había una máquina de escribir y montones de lo que parecían manuscritos a medio escribir.
+98:0848|En el cajón de la mesa había unos cuantos recibos metidos de cualquier manera, pero nada que sirviera de pista.
+98:0849|J.B. registró la estantería. Entre los libros amontonados de cualquier manera apareció una libreta bancaria.
+98:0850|J.B. cogió la libreta.
+99:0014|J.B. llegó a casa de los padres de la mujer de la víctima.
+99:0015|Por allí se sucedían las casas tranquilas de las afueras.
+99:0016|J.B. salió de casa de los Carrington.
+99:0017|«¿Es usted de la policía?» Salió una señora elegante.
+99:0018|«¿Qué desea?»
+99:0024|J.B. estaba ante la casa del dueño del Gaslight Theater.
+99:0025|El verde del jardín era precioso.
+99:0027|«¿De la policía? No tengo nada que hablar con ustedes.»
+99:0028|«¿Usted otra vez?»
+99:0034|J.B. se detuvo ante un bloque de apartamentos blanco.
+99:0035|Estaba cerca del Howlington College.
+99:0036|J.B. salió del apartamento de Sherry.
+99:0037|«¿Quién es? Ah, el inspector...»
+99:0038|«¿Algo más?»
+99:0044|J.B. llegó a una iglesia rodeada de árboles.
+99:0045|Todo estaba en calma.
+99:0046|J.B. dejó atrás la iglesia de St. North.
+99:0047|«¿Viene a rezar?» Salió el pastor.
+99:0048|«Otra vez por aquí.»
+99:0049|En la capilla reinaba un silencio que invitaba a rezar.
+99:0054|J.B. llegó a la entrada del cementerio, en medio del bosque.
+99:0055|El aire era frío.
+99:0056|J.B. volvió a la entrada del cementerio.
+99:0057|«¿Es usted de la policía?» Dentro del cementerio había un hombre.
+99:0059|Alrededor había muchas tumbas.
+99:0064|J.B. llegó al Howlington College, donde se había cometido el crimen.
+99:0065|El campus era amplio y bonito.
+99:0066|J.B. salió de la universidad.
+99:0067|«Vaya, inspector, ¿investigando? Gracias por su trabajo.»
+99:0069|En el campus se alzaba la estatua del fundador.
+99:0074|J.B. llegó al aparcamiento que gestionaba Robbins & Co.
+99:0075|Había varios coches aparcados.
+99:0076|J.B. salió del aparcamiento.
+99:0077|«Para aparcar, pase por aquí.»
+99:0079|Era un aparcamiento amplio.
+99:0084|«¿Quería algo de mí?»
+99:0086|«Soy Martha Carrington.»
+99:0087|«Tengo 45 años.»
+99:0088|«No trabajo.»
+99:0090|«Mi marido, Joe; mi hijo, Ralph, y Janet.»
+99:0091|«Me encantan las flores. En el jardín tengo muchísimas rosas.»
+99:0092|«Antes de casarme era enfermera.»
+99:0093|«Nací en Boston. Vivo en esta ciudad desde hace cinco años.»
+99:0095|«Siento mucho lo que ha pasado. Ojalá atrapen pronto al culpable.»
+99:0097|«Desde lo que pasó ha vuelto a esta casa, pero está hecha una enferma.»
+99:0098|«¿Janet matar a Bill? Ni hablar. Es un error.»
+99:0099|«Es un hombre admirable. Ha perdido a su hijo y, aun así, se preocupa por Janet. Se lo agradezco mucho.»
+99:0100|«¿Puede un padre matar a su propio hijo?»
+99:0101|«Es el hermano de Bill.»
+99:0102|«No creo que Fred sea el culpable.»
+99:0103|«Es muy amable. Cuando la boda de Janet, nos ayudó con muchas cosas.»
+99:0105|«No lo he visto mucho, así que no lo conozco bien.»
+99:0106|«¿Ese hombre es el culpable?»
+99:0107|«Me animó a entrar en el Anemone Club, pero no se me da bien estar en público y le dije que no.»
+99:0109|«Pues nunca he hablado con ella.»
+99:0111|«Hoy ha ido a trabajar. Mi marido tiene una inmobiliaria en el distrito A: “Home Estate Agent”.»
+99:0112|«Mi marido... no es el culpable.»
+99:0115|«Estudia en el Howlington College. Últimamente se encierra en su cuarto y apenas habla. Ya no sé qué le pasa por la cabeza.»
+99:0116|«Ralph no ha hecho nada.»
+99:0117|«No lo conozco.»
+99:0121|«Ayudó mucho a Janet. Por lo visto le enseñó las costumbres de los Robbins y muchas otras cosas.»
+99:0131|«No conozco a esa persona.»
+99:0133|«No lo sé, pero...»
+99:0134|«La verdad es que vino aquí una vez.»
+99:0135|«Estaba en casa. Mi marido volvió hacia las once y media.»
+99:0136|«No salí a ningún sitio. Estuve todo el tiempo en casa.»
+99:0139|«En casa no tenemos pistolas.»
+99:0141|«No lo sé. En casa nadie lleva lentillas.»
+99:0143|«Nos casamos en segundas nupcias. Mi primer marido murió cuando Janet y Ralph tenían un año. Me casé con Joe hace diez años.»
+99:0144|«Mi primer marido vivió hace tiempo en esta ciudad.»
+99:0145|«Es una asociación benéfica que lleva la señora de Holding.»
+99:0147|«Hace veinte años no vivía en esta ciudad, así que no lo sé bien...»
+99:0148|«La verdad es que mi primer marido trabajaba en el Liberty Bank.»
+99:0149|«Pues yo no sé nada.»
+99:0150|«Mi marido era socio del Red Tie Club.»
+99:0151|«... Ese caso no tiene nada que ver conmigo.»
+99:0152|«... El nombre de mi difunto marido es Henry Crane...»
+99:0157|«No, nada.»
+99:0159|«¿Qué pasa? No tengo nada que hablar con la policía.»
+99:0160|«¿Todavía quiere algo?»
+99:0161|«Ralph Carrington.»
+99:0162|«Tengo 21 años.»
+99:0163|«Estudio en el Howlington College.»
+99:0165|«Mis padres y una hermana que está casada.»
+99:0166|«Leer.»
+99:0168|«Nací en Boston.»
+99:0169|«En la universidad estoy en un club de investigación de psicología criminal.»
+99:0170|«Para ser sincero, ese hombre no me gustaba. Pero que lo mataran... me ha dejado de piedra.»
+99:0172|«Está destrozada, como si estuviera enferma. Normal: a los seis meses de casarse le han matado al hombre que amaba.»
+99:0173|«Janet no es la culpable.»
+99:0174|«Nunca he hablado en serio con él, así que no lo sé.»
+99:0176|«Parece algo más formal que Bill, pero es indeciso y algo apocado.»
+99:0177|«¿Lo han detenido?»
+99:0180|«Nunca he hablado con él.»
+99:0182|«Parece una señora pesada. Nunca he hablado con ella.»
+99:0184|«¿Ese tipo tan poco fiable? No tengo nada que decir de él.»
+99:0186|«No es muy simpático con la gente, pero es un padre al que respeto.»
+99:0188|«Mi madre está muy preocupada por si a Janet le pasa algo con todo esto.»
+99:0192|«No lo sé.»
+99:0194|«Lo vi con Bill en el Hungry Fisherman.»
+99:0196|«Esa criada odiaba a Bill. Dicen que a Fred lo mima muchísimo.»
+99:0198|«Es la secretaria de Bill. Una mujer seria. Buena persona.»
+99:0202|«A ella la conozco. Es la que toca el piano en el Hungry.»
+99:0204|«Nunca la he visto.»
+99:0210|«Fui a ver a unos amigos y volví a medianoche.»
+99:0211|«Sí, es verdad que me separé de Nick y los demás hacia las diez. Después... di un paseo y volví a casa, nada más...»
+99:0212|«No sé nada de ningún seguro.»
+99:0214|«Es una pistola para defensa personal. No tiene nada de raro.»
+99:0215|«... No tengo nada que decir...»
+99:0216|«No es mío.»
+99:0218|«Mi madre me dijo que mi verdadero padre murió de una enfermedad. Para mí, mi padre de verdad es el de ahora.»

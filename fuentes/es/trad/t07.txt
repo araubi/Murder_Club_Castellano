@@ -1,0 +1,87 @@
+# Gregory Raymond (banco), Robert Osborne (hotel), Nick Goodman (hamburguesería)
+97:0561|«El golf.»
+97:0562|«Tengo el título de contable.»
+97:0563|«Soy de Nevada.»
+97:0564|«Pertenezco a la asociación de banca.»
+97:0565|«Trabajábamos con el presidente de Robbins & Co. Era joven, pero muy hábil. Hace poco había construido un aparcamiento nuevo. Lo que ha pasado es muy triste.»
+97:0567|«Pues nunca llegué a conocer a su esposa.»
+97:0568|«¿Es verdad que esa persona es el culpable?»
+97:0569|«Tratamos desde hace mucho con el presidente de honor Robbins. Es muy exigente con el trabajo; Robbins & Co. es lo que es gracias a él.»
+97:0570|«¿Es verdad que lo han detenido?»
+97:0571|«Es el hermano del presidente Robbins, ¿no? Supongo que será el próximo presidente.»
+97:0573|«Pues no lo conozco.»
+97:0575|«El presidente de HH Company es buena persona, pero algo demasiado optimista. Por lo visto, su gestión no es muy sólida.»
+97:0577|«La vi una vez. Es una señora muy habladora.»
+97:0579|«Es un hombre serio, pero no creo que valga para dirigir una empresa.»
+97:0581|«Es el padre de la mujer del presidente Robbins, ¿verdad? Pues el terreno donde Robbins hizo el aparcamiento era suyo, y por ser su yerno, se lo vendió muy barato.»
+97:0582|«¿No me diga que ese hombre es el culpable?»
+97:0583|«Pues no lo conozco.»
+97:0587|«El doctor Rendell es un gran médico.»
+97:0588|«He oído que sospechan de él.»
+97:0593|«Es la secretaria del presidente Robbins, ¿no? Una mujer atenta y amable. Al presidente le gustaba y la llevaba a menudo con él.»
+97:0595|«Pues yo no lo sé.»
+97:0599|«El señor McBain es cliente nuestro desde hace mucho.»
+97:0600|«No me diga que él...»
+97:0601|«La verdad es que no me sé los nombres de los clientes particulares.»
+97:0605|«Ese día estaba de viaje de trabajo en Nueva York; no estaba aquí.»
+97:0607|«Sí, hubo un caso así. Ahora pienso que el culpable sería Henry Crane. Aun así, el dinero nunca apareció. Es una mancha en la historia de nuestro banco.»
+97:0608|«La verdad es que yo era compañero de Crane entonces. Un hombre delgado de ojos castaños. Acababa de ser trasladado, su familia seguía en Boston, su destino anterior, y aquí vivía solo.»
+97:0609|«Por culpa de aquel incendio desaparecieron todas las pistas. No quedó nada de Henry Crane, que acababa de llegar por el traslado.»
+97:0610|«Creo que su tumba está en el cementerio de Downhills.»
+97:0611|«Pues yo no lo sé.»
+97:0613|«Nuestro Liberty Bank tiene una gestión totalmente saneada.»
+97:0627|«No sé si debería contarle esto, pero últimamente a HH Company le van muy mal las cosas. Incluso he oído rumores de que el señor Holding ha pedido dinero a gente rara.»
+97:0629|«¿En qué puedo ayudarle?»
+97:0630|«¿Desea algo más?»
+97:0631|«Me llamo Robert Osborne.»
+97:0632|«Tengo 54 años.»
+97:0633|«Soy el gerente de este hotel.»
+97:0635|«Tengo mujer y dos hijos.»
+97:0636|«Me gusta observar pájaros.»
+97:0637|«Me aprendo la cara y el nombre de un cliente a la primera.»
+97:0638|«De Nueva Orleans.»
+97:0639|«Pertenezco a la asociación de hoteleros.»
+97:0640|«El señor Robbins venía a menudo, así que me quedé de piedra. Aquel día también tenía una reserva: le habíamos preparado una habitación doble.»
+97:0642|«Pues no conozco a su esposa.»
+97:0644|«Es un personaje conocido de la ciudad y viene de vez en cuando.»
+97:0646|«No lo conozco bien.»
+97:0650|«Vino alguna vez con el señor Robbins. Parecía una reunión de negocios.»
+97:0652|«Celebró aquí una fiesta benéfica organizada por el Anemone Club.»
+97:0656|«No conozco a nadie con ese nombre.»
+97:0662|«No tengo nada que contarle.»
+97:0664|«Pues no me suena ese nombre.»
+97:0668|«Si es quien creo, venía a veces con el señor Robbins, el que mataron. ¿Una rubia de pelo largo, verdad?»
+97:0672|«Antes tocaba el piano en el bar de este hotel.»
+97:0674|«El señor McBain es uno de los accionistas del hotel. Dicen que hace unos veinte años perdió a su padre y heredó una fortuna. Por lo visto es muy rico.»
+97:0678|«Esa persona está alojada aquí. Ya lleva unas tres semanas.»
+97:0680|«Esa noche estuve trabajando aquí.»
+97:0682|«Sí, un cliente lo denunció, pero parece que fue una confusión y apareció. Pensaba avisar a la policía.»
+97:0684|«Sara Shields dejó el hotel después de aquel suceso.»
+97:0686|«Solo recuerdo que hubo un caso así.»
+97:0688|«Pues... mmm, ¿el Red Tie Club...? Me suena de algo, pero no me acuerdo...»
+97:0689|«¡Eso es! Ya me acuerdo. Hace mucho tiempo, era un grupo de aficionados a la novela policiaca del señor McBain y el doctor Rendell. A veces se reunían en este hotel.»
+97:0690|«Pues eso no lo recuerdo.»
+97:0702|«No sé si debería contarle esto, pero la noche del crimen un cliente salió tarde y volvió hacia las dos de la madrugada. Es un señor que me da mala espina... Sí, se llama Manuel Berkeley.»
+97:0704|«¡Hola! ¿Quiere hablar conmigo?»
+97:0705|«Lo siento, pero no he hecho nada para que me detenga la policía.»
+97:0706|«Soy Nick Goodman. Bonito nombre, ¿eh?»
+97:0707|«Tengo 20 años.»
+97:0708|«Soy universitario. Aquí trabajo a tiempo parcial.»
+97:0710|«Mis padres y mi hermana pequeña.»
+97:0711|«Tengo un grupo con unos amigos y tocamos a todo volumen.»
+97:0712|«¡Toco la guitarra de miedo!»
+97:0713|«Nací en esta ciudad.»
+97:0714|«Estoy en un club de la universidad.»
+97:0715|«Ah, el que mataron. Aún no han cogido al culpable, ¿no?»
+97:0717|«Ah, es la hermana de un amigo.»
+97:0725|«Ah, ese es el presidente de HH Company, ¿no? Dicen que esa empresa va fatal. Un amigo trabajó allí y se quejaba de que no le pagaron.»
+97:0731|«Es el padre de un amigo, pero no lo conozco.»
+97:0733|«Lo vi una vez que fui a casa de Ralph. Parecía amable.»
+97:0735|«Sí, lo conozco. Vamos juntos al seminario de la universidad: Psicología Criminal, con el profesor Ford. La noche del crimen también fuimos juntos a dar una vuelta en coche.»
+97:0736|«¿Lo han detenido...?»
+97:0739|«¿Quién es ese?»
+97:0745|«Es el dueño de un pub al que voy a veces.»
+97:0747|«Soy fan suyo. Tiene un aire misterioso que me encanta. Parece que mucha gente va al local solo por ella.»
+97:0749|«Es el dueño del cine donde trabaja Daisy, ¿no? Un señor que siempre lleva un puro y va de importante.»
+97:0751|«Lo he visto en el Hungry Fisherman. Siempre está fanfarroneando. Dice que hace poco le salió un buen trabajo, pero en realidad es un novelista que no vende nada, ¿no?»
+97:0755|«Justo estaban de obras en el local, así que ese día cerramos a las tres. Luego fui a buscar a Daisy y después quedamos con Ralph para dar una vuelta en coche. Volví antes de las doce.»

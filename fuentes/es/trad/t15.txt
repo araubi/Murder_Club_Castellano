@@ -1,0 +1,112 @@
+# McBain (cont.), Morton Bradley (vigilante), Castony Brown (pastor), Gail Lehman (guarda), Janet
+99:0412|«¿Así que sospechan de él...?»
+99:0413|«Pues nunca lo he visto.»
+99:0417|«Es uno de mis amigos.»
+99:0418|«Simon es inocente.»
+99:0419|«Es la chica que Simon tiene acogida.»
+99:0420|«¿Fue ella?»
+99:0421|«Es la criada de los Robbins.»
+99:0423|«Es la secretaria de Bill.»
+99:0425|«No lo sé.»
+99:0427|«Pues no lo sé.»
+99:0431|«¿Quién es ese?»
+99:0433|«Nunca he visto a ese hombre.»
+99:0435|«Aquella noche vi a Edward después de mucho tiempo y bebimos juntos. Nada más.»
+99:0436|«Edward se fue hacia las diez y luego me acosté.»
+99:0437|«Eso es...»
+99:0438|«... ¡Ugh...!»
+99:0439|«Soy soltero por convicción. Nunca se me ha ocurrido meterme en algo tan agobiante como el matrimonio.»
+99:0441|«Ahora que lo dice, creo que hubo un caso así, pero no lo recuerdo.»
+99:0442|«Le digo que no lo sé, y usted dale que dale.»
+99:0443|«No lo recuerdo.»
+99:0444|«Era una reunión de pasatiempo que montaron unos amigos muy charlatanes. Nada importante.»
+99:0445|«¿Para qué me pregunta eso a mí?»
+99:0446|«No tengo nada que contar.»
+99:0447|«El cine va muy bien. No tiene por qué preocuparse.»
+99:0449|«Yo no sé nada.»
+99:0457|«Ahora que lo pienso, por lo visto Bill era bastante juerguista.»
+99:0459|«Gracias por su trabajo, inspector.»
+99:0460|«¿Algo más...?»
+99:0461|«Me llamo Morton Bradley.»
+99:0463|«Soy el vigilante de esta universidad.»
+99:0465|«Mujer y dos hijas.»
+99:0466|«La pesca. El domingo pasado saqué una lubina negra enorme en el río Liberty.»
+99:0468|«De la ciudad del otro lado del río.»
+99:0469|«Nada en especial.»
+99:0470|«Fui yo quien lo encontró. Qué susto me di. Abrí la puerta del coche y se me cayó encima de golpe. Era la primera vez que veía a una persona asesinada y me quedé sin fuerzas.»
+99:0474|«Es el padre del asesinado, ¿no? Vino por aquí después del crimen.»
+99:0478|«Es la hermana, ¿no? Vino con un ramo de flores después del crimen.»
+99:0490|«Ah, el alumno del profesor Ford. Andaba rondando por aquí después del crimen. Cuando le pregunté, me dijo que lo estaba investigando para el seminario.»
+99:0492|«Es el forense, ¿no? En casos así los médicos también lo pasan mal.»
+99:0494|«No tengo ni idea.»
+99:0500|«Ah, a ese lo veo mucho pescando. Es compañero de pesca.»
+99:0510|«Ese día tenía turno de noche. Hacia las dos terminé la ronda y encontré el coche junto a la puerta de servicio.»
+99:0512|«Vi un coche sospechoso y, al acercarme a mirar dentro, la puerta se abrió y se me cayó encima. Qué susto. Ese coche lo había aparcado un alumno nuestro, y dicen que la puerta estaba forzada.»
+99:0514|«Parece que al señor Robbins lo mataron en otro sitio, lo trajeron hasta aquí y lo dejaron dentro de ese coche. Eso dijeron los de criminalística. Era un hombre corpulento; una sola persona no habría podido cargar con él.»
+99:0516|«Sí, lo recuerdo. Es un caso famoso en esta ciudad.»
+99:0520|«Lo conozco. Fue hace unos veinte años, ¿no?»
+99:0532|«La verdad es que, antes de encontrar al señor Robbins, oí un coche que se alejaba a toda velocidad junto a la puerta de servicio. Estaba oscuro y no lo vi bien, pero creo que era azul. Me dio mala espina.»
+99:0534|«Si tiene alguna preocupación, cuéntemela.»
+99:0536|«Me llamo Castony Brown.»
+99:0538|«Soy el pastor de esta iglesia.»
+99:0540|«Vivo con Dios.»
+99:0541|«Dar amor a los demás.»
+99:0542|«Soy pastor.»
+99:0543|«Nací en Kentucky.»
+99:0544|«Pertenezco a la asociación cristiana.»
+99:0545|«El funeral del señor Robbins se celebró en esta iglesia. Recemos para que descanse en paz en el cielo.»
+99:0547|«En esta iglesia donde juró amor y oyó las campanas de su felicidad, apenas seis meses después viste de luto. Es una desgracia increíble, pero espero que no pierda la esperanza y viva con alegría.»
+99:0549|«Es un hombre admirable. También hace donativos a esta iglesia.»
+99:0551|«Es un hombre serio.»
+99:0553|«Viene a la iglesia todos los domingos sin falta. Se ha convertido en una buena esposa.»
+99:0555|«No viene mucho a la iglesia.»
+99:0557|«Es la presidenta del Anemone Club, y muy activa en la iglesia.»
+99:0559|«Su boda con Kate se celebró aquí. Parece que son muy felices.»
+99:0563|«La señora Carrington siempre escucha con atención lo que digo.»
+99:0565|«Nunca he hablado con calma con él.»
+99:0567|«Viene a la iglesia los domingos.»
+99:0569|«La tumba de su padre está en el cementerio de detrás, ¿verdad? Parece que de vez en cuando trae flores.»
+99:0571|«La señora Pamela también viene a menudo.»
+99:0573|«Vino a rezar hace una semana. Parece que rezó por el alma del señor Robbins.»
+99:0579|«Viene de vez en cuando.»
+99:0585|«Por supuesto, estuve aquí todo el tiempo.»
+99:0589|«Siento no poder ayudarle, pero no sé nada.»
+99:0595|«Sí, detrás de esta iglesia. Allí también está la tumba del padre de la señorita Susie.»
+99:0607|«Ahora que lo pienso, la noche del crimen oí un coche por la zona del cementerio de detrás. Y también me pareció oír voces. Ojalá no tenga nada que ver con el caso.»
+99:0609|«¿Qué pasa?»
+99:0610|«Me está estorbando en el trabajo. Váyase de una vez.»
+99:0611|«Me llamo Gail Lehman.»
+99:0613|«Soy guarda de seguridad contratado por Robbins & Co.»
+99:0615|«Tengo mujer y un hijo.»
+99:0616|«No me salto nunca el footing de cada mañana.»
+99:0617|«Nada en especial.»
+99:0618|«Nací en Filadelfia.»
+99:0620|«Nunca vi al presidente, pero dicen que era muy hábil.»
+99:0624|«Es el presidente de honor de Robbins & Co.»
+99:0636|«Es el de la inmobiliaria. Dicen que es quien vendió este aparcamiento.»
+99:0660|«Este aparcamiento cierra a las ocho. Después me cambié y fui directo a casa.»
+99:0662|«El coche robado todavía no ha aparecido.»
+99:0664|«¿Hubo un caso así?»
+99:0682|«Que quede entre nosotros, pero dicen que el presidente Robbins, el que mataron, tenía unos métodos muy sucios. Por lo visto este terreno lo consiguió así, y el día antes del crimen tuvo una buena bronca con el de la inmobiliaria.»
+99:0684|«Sí... ¿qué desea?»
+99:0685|«¿Desea... algo más...?»
+99:0686|«Soy Janet Robbins.»
+99:0688|«No trabajo. Antes de casarme ayudaba en la tienda de mi padre.»
+99:0690|«A mi marido, Bill, lo mataron... Tengo a mi padre, a mi madre y a mi hermano.»
+99:0691|«... Ahora mismo no me gusta nada.»
+99:0693|«Nací en Boston.»
+99:0694|«Soy socia del Anemone Club.»
+99:0695|«... No quiero hablar más de Bill.»
+99:0699|«Mi suegro no derramó ni una lágrima cuando mataron a Bill. Solo piensa en la empresa.»
+99:0701|«Fred es buena persona.»
+99:0702|«No me diga que Fred...»
+99:0703|«Kate siempre me defendía.»
+99:0705|«Bill decía que tuviera cuidado con la gente así de zalamera.»
+99:0707|«Es la presidenta del Anemone Club. Yo... no la soporto. No hace más que hablar mal de Kate.»
+99:0709|«Venía a casa de vez en cuando.»
+99:0711|«Mi padre se oponía con todas sus fuerzas a nuestra boda.»
+99:0713|«Es una madre muy cariñosa.»
+99:0715|«Somos gemelos. Desde pequeños siempre íbamos juntos. Por eso, cuando decidí casarme con Bill, le sentó fatal.»
+99:0717|«La veo de vez en cuando, pero no la conozco mucho.»
+99:0719|«... No conozco bien a esa persona.»
+99:0721|«La señora Pamela solo se preocupa por Fred. Seguro que a Bill no lo soportaba.»

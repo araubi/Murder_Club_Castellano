@@ -1,0 +1,100 @@
+# Paul Davis (pub), Sara Shields (pianista), Daisy Harnest (cine), Gregory Raymond (banco)
+97:0335|«Tengo mujer y dos hijos.»
+97:0336|«Me encanta pescar. Por eso le puse ese nombre al local.»
+97:0337|«Tengo el título de cocinero.»
+97:0338|«Soy del sur.»
+97:0339|«Pertenezco a la asociación de hosteleros.»
+97:0340|«Aquel día el señor Robbins estaba de muy buen humor y bebía tan a gusto. Sí, vino solo, sin compañía. Me cuesta creer que luego le pasara aquello.»
+97:0342|«Antes de casarse venía mucho con el señor Robbins. Era una chica encantadora.»
+97:0343|«No me diga que la culpable es su mujer...»
+97:0344|«Por lo visto el señor Robbins no se llevaba muy bien con su padre. Una vez, borracho, dijo algo como “Odio a mi viejo”.»
+97:0345|«He oído que lo han detenido.»
+97:0346|«Ha venido por aquí un par de veces. No con su hermano, sino solo.»
+97:0347|«¿Esa persona es el culpable?»
+97:0348|«Nunca lo he visto.»
+97:0352|«No lo conozco.»
+97:0358|«No lo sé.»
+97:0360|«Una vez se peleó aquí con el señor Robbins. Creo que fue antes de la boda. Le daría rabia que le quitaran a su querida hermana.»
+97:0364|«Pues nunca he oído ese nombre.»
+97:0372|«Es buena chica. No lo digo por cumplir: trabaja con mucha seriedad.»
+97:0374|«Ese hombre es muy conocido por aquí. Lleva un pequeño cine, pero dicen que tiene mucho dinero.»
+97:0376|«El señor Howard no es mala persona, pero es un fanfarrón. Siempre tiene problemas con otros clientes. Sobre todo buscaba pelea con el señor Robbins. Aquel día se fue hacia las doce.»
+97:0377|«Así que fue el señor Howard...»
+97:0380|«Estuve todo el tiempo en el local. Sí, no salí. Cerré hacia las dos de la madrugada y luego fui directo a casa.»
+97:0382|«Recuerdo que hubo un caso así cuando yo iba al instituto, pero no tengo nada especial que contarle.»
+97:0386|«No lo recuerdo.»
+97:0388|«Llevo una vida de casado normal y corriente.»
+97:0390|«Sí, es verdad que Sara sufrió un suceso terrible. Pero ella no cuenta nada. Déjenla tranquila, por favor.»
+97:0392|«¿El coche? Siempre viene mi mujer a recogerme cuando cierro el local. El coche es amarillo.»
+97:0402|«La verdad es que el día del crimen vi al señor Howard delante del local. Sí, al cerrar para irme, así que serían las dos. Me dio mala espina.»
+97:0404|«¿De qué quiere hablar conmigo?»
+97:0405|«Yo no tengo nada que contar.»
+97:0406|«Sara Shields.»
+97:0407|«¿Cuántos años me echas?... Ah, fallaste... Tengo 23.»
+97:0408|«Toco el piano aquí para los borrachos.»
+97:0409|«Hoy, del grupo B.»
+97:0410|«No tengo a nadie. Estoy sola.»
+97:0411|«Lo que me gusta es estar sola sin hacer nada. Lo que no me gusta, hablar con policías.»
+97:0412|«Aparte de tocar el piano, no sé hacer nada.»
+97:0413|«Nací en California.»
+97:0414|«Ninguno.»
+97:0415|«Quién iba a decir que lo matarían. Nadie sabe lo que le espera. La otra noche vino solo, pero el señor Robbins solía traer a una mujer de pelo largo.»
+97:0417|«Vino una vez por aquí. Parece tranquila, pero creo que cuando se obsesiona con algo es capaz de cualquier cosa.»
+97:0418|«No creo que esa persona fuera capaz de matar al señor Robbins.»
+97:0419|«No lo sé.»
+97:0421|«Ha venido por aquí algunas veces.»
+97:0422|«Él y el difunto señor Robbins no eran hermanos de verdad, ¿no? Una vez lo dijo borracho: que no eran de la misma sangre.»
+97:0423|«No lo sé.»
+97:0429|«No conozco a esa persona.»
+97:0431|«No lo sé. Oye, ya vale, ¿no? Me estoy aburriendo.»
+97:0437|«Es inútil preguntarme. No sé nada.»
+97:0439|«Pues... es que los demás no me interesan.»
+97:0445|«El dueño es buena persona.»
+97:0447|«......»
+97:0449|«Es el dueño del cine. Siempre lleva un puro en la boca. Por cierto... al volver del trabajo vi al señor McBain cerca de la universidad. Parecía venir andando desde la iglesia.»
+97:0450|«Ese tiene pinta de haber hecho algo.»
+97:0451|«Siempre va de sobrado y se pone de mal humor si alguien destaca más que él. No lo soporto. Aquel día también buscó pelea con el señor Robbins. Creo que dijo que vivía en un apartamento del distrito B.»
+97:0452|«Ese no tiene valor para matar a nadie.»
+97:0453|«No me acuerdo de los nombres de la gente. Además, quién sabe si esa persona se llama así de verdad.»
+97:0455|«Estuve todo el rato tocando. Me fui hacia las dos.»
+97:0457|«Eso ya lo he olvidado. No tengo nada que contar a estas alturas.»
+97:0458|«No tengo ni idea de quién pudo ser. Fuera quien fuera, a mí ya no me importa...»
+97:0459|«Yo nunca me dejaría un pendiente en un dormitorio.»
+97:0461|«Ahora mismo eso no me interesa.»
+97:0463|«Yo tengo un coche blanco.»
+97:0477|«Aquella noche, mientras bebía, el señor Robbins murmuró como para sí: “Así que Liberty...”. ¿Se referiría al banco del distrito A?»
+97:0479|«Sí, ¿qué desea?»
+97:0480|«¡Le cuento todo lo que sé!»
+97:0481|«Soy Daisy Harnest.»
+97:0482|«¡Tengo 19 años!»
+97:0483|«Estudio en el Howlington College. Mi padre conoce al dueño, el señor James McBain, y por eso me deja trabajar aquí a tiempo parcial.»
+97:0484|«Sí, del grupo A.»
+97:0485|«Mis padres y mi hermana pequeña.»
+97:0486|«Ver películas y... el jazz dance.»
+97:0487|«Hace poco me saqué el título de monitora de jazz dance. ¡Con mi malla estoy de lo más provocativa!»
+97:0488|«Del pueblo de al lado.»
+97:0489|«Estoy en el club de cine de la universidad.»
+97:0490|«¿Es el que mataron el otro día? Lo vi en el periódico. Dicen que aún no han atrapado al culpable.»
+97:0492|«Iba un curso por delante de mí en el instituto.»
+97:0494|«¡No lo sé!»
+97:0498|«Pues no lo sé.»
+97:0504|«No tengo ni idea.»
+97:0510|«Ralph es amigo de mi novio, Nick. El día del crimen también fuimos juntos a dar una vuelta en coche.»
+97:0512|«¿Quién es? No lo conozco.»
+97:0514|«¿Quién?»
+97:0522|«Dicen que es muy guapa. Mi novio es fan suyo. ¡Y la alaba delante de mí como si nada! Qué rabia.»
+97:0524|«El dueño casi nunca está aquí. La casa del señor McBain está junto a la universidad, en el distrito C.»
+97:0526|«Es el novelista, ¿no? El otro día vino a ver una película. ¡Me dijo que escribiría un libro con una protagonista inspirada en mí! Ji, ji.»
+97:0530|«Creo que la última sesión de aquella noche terminó hacia las nueve. Luego vino a buscarme mi novio, Nick, y fuimos a dar una vuelta en coche. A las once y media ya estaba en casa.»
+97:0532|«Yo no llevo pendientes, no me gustan.»
+97:0534|«Pues no sé nada de ese caso.»
+97:0536|«¡Qué va, todavía no! Casarme es cosa de dentro de mucho tiempo.»
+97:0538|«Yo no tengo coche.»
+97:0552|«Los policías sois... ¡en-can-ta-do-res!»
+97:0554|«En nuestro banco no hay nada que deba preocupar a la policía.»
+97:0555|«¿Desea preguntarme algo más?»
+97:0556|«Me llamo Gregory Raymond.»
+97:0557|«Tengo 50 años.»
+97:0558|«Soy el director del Liberty Bank.»
+97:0559|«Del grupo 0.»
+97:0560|«Tengo mujer y tres hijos.»

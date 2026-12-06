@@ -1,0 +1,71 @@
+# Comisaría, criminalística, archivo, fiscal, interrogatorios; informes de criminalística; archivo de casos
+96:0001|J.B. salió a investigar en busca de pistas.
+96:0002|«¡Hola, J.B.! ¿Qué tal va ese caso? Seguro que lo resuelves sin problemas», dijo Catherine con una sonrisa.
+96:0003|«J.B., ¿cómo va la investigación? ¡Ánimo!»
+96:0004|«J.B., ¿te apetece un buen café? De vez en cuando también hay que tomarse un respiro.»
+96:0005|«¿No estás un poco cansado? La investigación es importante, pero me preocupa tu salud.»
+96:0006|«J.B., ¿cómo va la investigación? Si es algo de criminalística, déjalo en mis manos.»
+96:0007|«¿Has encontrado algo interesante?»
+96:0008|«¿Has encontrado alguna buena pista? Enséñamela.»
+96:0009|Las montañas de expedientes apilados olían a moho. Quizá entre ellos hubiera alguna pista para resolver el caso... J.B. se quedó mirando los papeles.
+96:0010|En la penumbra del archivo se guardaba la historia de incontables crímenes. J.B. buscó expedientes de casos que pudieran tener relación con su investigación.
+96:0011|«Harold, ¿cómo va la investigación? No me gustan las investigaciones basadas en corazonadas.»
+96:0012|«Supongo que ya sabes que una investigación exige seguir los procedimientos legales al pie de la letra.»
+96:0013|«¿Qué ocurre? ¿Vienes a pedir una orden?»
+96:0014|En la sala de interrogatorios flotaba un ambiente pesado.
+96:0015|El sospechoso se sentó al otro lado de la mesa con aire inquieto.
+96:0016|Todavía no habían traído a ningún sospechoso para interrogarlo.
+96:0017|«Harold, ¿cuánto tiempo piensas perder con ese caso? Despáchalo de una vez. La policía tiene mucho trabajo.»
+96:0018|«¿Todavía no sabes quién es el culpable? Si seguimos dando largas, los ciudadanos perderán la confianza en nosotros. ¡Por el honor de la policía, resuelve el caso cuanto antes!»
+96:0019|J.B. no llevaba ninguna prueba.
+96:0020|«Me preguntas por los resultados, pero aún no me has enseñado nada.»
+96:0021|«Es de plata, y bastante cara. Lleva grabadas unas pequeñas iniciales: “S.M.”. No hay manchas de sangre ni huellas dactilares.»
+96:0022|«Es una póliza de seguro de vida. La emitió “Heart Safe”, una agencia de seguros del distrito A. El asegurado es Bill Robbins; la cantidad, un millón de dólares, y la beneficiaria, su esposa Janet.»
+96:0023|«Es una peluca de mujer, de pelo largo. No tiene nada de particular. Puede que la usaran para arreglarse o para disfrazarse.»
+96:0024|«Es una carta: “Querida S.M.: ¿por qué tú, con un hombre así...? El único que te quiere de verdad soy yo. Aunque tenga que matarlo, a ti...”. La firma Fred Robbins.»
+96:0025|«Una Derringer del calibre 22, de las que llevan las jóvenes para defenderse. Ha sido disparada. Tiene dos huellas: son de Sherry McDonald y de Ralph Carrington.»
+96:0026|«Es un pañuelo de seda. El análisis de la sangre da el grupo AB.»
+96:0027|«Es un cuchillo fino de cortar carne. Su tamaño casi coincide con el del arma del crimen. Hay restos leves de sangre. Es del grupo AB.»
+96:0029|«Es una foto muy antigua. Entre dos hombres hay una niña pequeña. El hombre de la izquierda va con muletas.»
+96:0030|«J.B., ¿de dónde has sacado esto? ¡Son huesos humanos! Su dueño tenía la pierna derecha atravesada por una bala. ¿Lo hirieron en Vietnam, quizá?»
+96:0031|«Es un recorte de periódico bastante viejo: “Desfalco del Liberty Bank: ¿caso sin resolver para siempre?”. Es de hace veinte años. ¿Tiene algo que ver con este caso?»
+96:0032|«Son lentillas azules. Con ellas cambia el color de los ojos.»
+96:0034|«Es un bisturí. Podría ser el arma del crimen, pero está bien desinfectado: no hay ni huellas ni sangre.»
+96:0035|«Parece la contabilidad secreta de HH Company. Tiene muchas deudas. La situación de la empresa es bastante mala.»
+96:0036|«Es una libreta del Liberty Bank a nombre de Stanley Howard. Qué raro: nunca había tenido saldo, pero a finales del mes pasado ingresaron una gran suma.»
+96:0037|«Es un pagaré de 300.000 dólares. El prestamista es Bill Robbins y el deudor, Tony Holding. El plazo de devolución ya ha vencido.»
+96:0038|«“Lista de socios del Red Tie Club”. Es bastante antigua. Aparecen James McBain, Edward Robbins, Simon Rendell y Henry Crane.»
+96:0039|[Desfalco del Liberty Bank]
+96:0040|Agosto de 1966: en el «Liberty Bank» del distrito A se descubre que falta una gran suma de dinero.
+96:0041|Henry Crane (32 años), cajero en aquella época, es interrogado por el desfalco, pero lo sueltan por falta de pruebas. La investigación
+96:0042|continúa, pero poco después Henry Crane muere en un accidente y, sin más pistas, el caso queda sin resolver.
+96:0043|[Agresión en Downhills]
+96:0044|23 de abril de 1983, de madrugada: la pianista Sara Shields (21 años), al volver del trabajo,
+96:0045|es atacada cerca del cementerio de Downhills. Un policía de ronda la encuentra inconsciente, pero el agresor ya ha huido. La
+96:0046|víctima tarda dos semanas en curarse. Por la oscuridad no hay pistas sobre el agresor. La investigación sigue abierta.
+96:0047|[Incendio de la casa de Crane]
+96:0048|30 de septiembre de 1966, de madrugada: se declara un incendio en casa de Henry Crane, cerca de la iglesia de St. North.
+96:0049|El fuerte viento hace que la casa arda por completo. Su dueño, el señor Crane, aparece calcinado. Se sospecha que el fuego fue provocado y se investiga como incendio intencionado,
+96:0050|pero no se aclaran ni la causa ni el foco, y el caso queda sin resolver.
+96:0051|Objeto robado: Ford blanco de 1986
+96:0052|Denuncia: «Robbins & Co.»|Presidente: Edward Robbins
+96:0053|Lugar del robo: distrito C, «aparcamiento de Robbins & Co.»
+96:0054|Al parecer, forzaron la cerradura mientras estaba aparcado.
+96:0055|Objeto robado: reloj de pulsera japonés
+96:0056|Denuncia: distrito A, «Hotel Grand»|Gerente: Robert Osborne
+96:0057|Lugar del robo: desconocido
+96:0058|Denuncian que desapareció de las pertenencias de un huésped.
+96:0059|Objeto robado: cuchillo de cortar carne
+96:0060|Denuncia: distrito B, «Biggers Store»|Dueño: Danny Biggers
+96:0061|Lugar del robo: la tienda
+96:0062|El dueño denuncia que se lo robaron de una estantería.
+96:0075|«Harold, pedir una orden sin haber investigado nada es de ingenuos.»
+96:0076|«Tal como va la investigación, no creo que haga falta registrar la casa.»
+96:0077|«De acuerdo. Te daré la orden de registro. Investiga a fondo.»
+96:0078|«¿Pero qué te has creído? ¡Pedir una orden de arresto sin investigar! No me hagas perder el tiempo.»
+96:0079|«Harold, no creo que tengas pruebas suficientes para una orden de arresto. Lo siento, pero no puedo autorizarla.»
+96:0080|«De acuerdo. Detén a esa persona e interrógala a fondo.» J.B. recogió la orden de arresto y detuvo al sospechoso.
+96:0081|«Soy la esposa de la víctima. Aquella noche no salí de casa. Yo quería mucho a Bill. No lo he matado.»
+96:0082|«Contraté el seguro de vida porque Bill dijo que de verdad quería hacerlo. Me lo callé porque no quería que sospecharan de mí por eso.»
+96:0083|«Es cierto que nuestro matrimonio no era del todo feliz, pero aun así yo quería a Bill. No lo he matado.»
+96:0084|«Bill... seguía viéndose con esa mujer después de casarnos... Le pedí muchas veces que la dejara, pero... no sirvió de nada. Aquel día volvimos a discutir y, sin darme cuenta, me cegué y fui hacia Bill con un cuchillo...»

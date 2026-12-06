@@ -1,0 +1,79 @@
+# Interrogatorios: Sherry, McBain, Wilbur Ford, Manuel Berkeley, ayudantes; confesión de Henry Crane
+96:0515|«Yo no tengo ningún motivo para matar al jefe.»
+96:0519|«Fue como si Bill hubiera matado a mi hermana. Estaba esperando la ocasión de vengarme. Pero yo no lo maté.»
+96:0520|«Yo no sé nada.»
+96:0521|«Se equivoca. Yo no lo hice.»
+96:0522|«Soy el dueño del Gaslight Theater. No tengo nada que ver con este caso. Déjenme volver; soy un hombre muy ocupado.»
+96:0523|«¿Insinúa que el Red Tie Club tiene algo que ver con este caso? Aquella noche di un paseo cerca del cementerio, nada más.»
+96:0524|«¿Qué iba a ganar yo matando a Bill? Llamarme culpable es un disparate.»
+96:0525|«Sí, aquella noche Bill nos citó y nos reunimos en el cementerio de Downhills. Bill quería sacar a la luz nuestro crimen perfecto. Nos exigió que le diéramos el dinero escondido.»
+96:0526|«Mientras hablaba con nosotros, quien apuñaló a Bill por la espalda fue... Henry Crane...»
+96:0543|«No conozco a ese hombre.»
+96:0545|«¿De dónde ha sacado esto...?»
+96:0546|«Yo no sé nada...»
+96:0547|«El Red Tie Club no tiene nada que ver con ese caso...»
+96:0549|«No sé nada.»
+96:0561|«Henry Crane ya está muerto...»
+96:0562|«Bill dijo... “El Red Tie Club es un club de asesinos”...»
+96:0563|«Yo no sé nada.»
+96:0564|«Ya le he dicho que no soy el culpable.»
+96:0565|«No tengo nada que decir.»
+96:0566|«No lo sé.»
+96:0567|«... No lo sé...»
+96:0568|«E-eso es...»
+96:0569|«No sé nada...»
+96:0570|«.........»
+96:0571|«Soy novelista. Cuando ocurrió el crimen estaba en mi habitación escribiendo. Lo de que maté a Bill Robbins es un error. Suéltenme.»
+96:0572|«Bill Robbins se burló de mí por lo del coche y me sentó muy mal. Pero matarlo, ni hablar.»
+96:0573|«Es la verdad, inspector. Confíe en mí.»
+96:0574|«Sí... Fui yo quien robó el coche del aparcamiento de Robbins & Co. Mis novelas no se venden y apenas me llega para vivir. Lo siento muchísimo. Fue un impulso.»
+96:0575|«Robé el coche, pero no he matado a nadie. Es la verdad. Créame.»
+96:0606|«Esto es...»
+96:0607|«Este dinero es de vender el coche.»
+96:0613|«No lo sé.»
+96:0616|«Yo no he matado a nadie.»
+96:0617|«Es la verdad. Créame.»
+96:0618|«No he hecho nada.»
+96:0619|«Yo no soy de los que pueden matar a alguien.»
+96:0620|«Soy Manuel Berkeley, un turista de Brasil. ¿Qué he hecho yo? La policía americana es muy bruta. Soy inocente.»
+96:0621|«Quería preguntar por un tal Henry Crane y fui a ver al presidente de Robbins & Co. Pero el presidente había cambiado: entonces conocí al señor Bill Robbins. Él no sabía nada.»
+96:0622|«Al día siguiente el señor Robbins vino al hotel y me hizo contarle con detalle lo de Henry Crane. Nada más.»
+96:0623|«Mis negocios en Brasil fracasaron y vine a pedir ayuda al señor Edward Robbins. Pensaba pedirle dinero prestado.»
+96:0624|«Al señor Bill Robbins, el que mataron, le conté aquella vieja historia y quedó en darme dinero. Pero no se presentó en el lugar acordado. No tengo ni para pagar el hotel. No he sido yo.»
+96:0641|«Este hombre es...»
+96:0642|«Yo llevé el cadáver del hombre de la izquierda hasta la casa de Henry Crane.»
+96:0645|«Cuando ocurrió aquello, yo trabajaba en Robbins & Co...»
+96:0646|«Yo ayudé a trasladar el cadáver...»
+96:0663|«No sé nada, así que no puedo contestar.»
+96:0665|«Hace veinte años llevé un cadáver a la casa de Crane y le prendí fuego...»
+96:0666|«Porque me lo pidió el presidente Robbins.»
+96:0667|«Yo... yo no he hecho nada.»
+96:0668|«Créame.»
+96:0670|Al otro lado de la mesa no había nadie.
+96:0671|El sospechoso ya estaba sentado al otro lado de la mesa.
+96:0672|Por ahora no aparecía ningún expediente que pareciera tener relación con este caso.
+96:0673|«¡Ugh...!»
+96:0674|«Yo... no sé nada.»
+96:0675|«¡Yo no sé nada!»
+96:0676|«Yo no sé nada.»
+96:0677|«No tengo ni idea de qué me habla.»
+96:0678|«No sé nada. Y de lo que no sé, poco puedo contarle.»
+96:0679|«Pues no sé nada.»
+96:0680|«Yo no sé nada, pero...»
+96:0682|«No sé nada de nada.»
+96:0683|«¿Qué quiere que le conteste? No sé nada.»
+96:0684|«Inspector, yo no sé nada. Déjeme volver a casa.»
+96:0685|«Yo no sé nada.»
+96:0686|«Hace veinte años, Edward Robbins, Simon Rendell, James McBain y yo éramos miembros del “Red Tie Club”, un grupo de aficionados a la novela policiaca de esta ciudad.»
+96:0687|«En el club, por turnos, presentábamos novelas policiacas propias y las criticábamos. Pero, con el tiempo, a los cuatro eso dejó de bastarnos.»
+96:0688|«Quisimos cometer de verdad un crimen perfecto. Uno se daría por muerto y viviría como otra persona. El culpable estaría muerto y el caso quedaría sin resolver para siempre.»
+96:0689|«Yo encajaba de maravilla como culpable de novela: vivía solo, sin familia; llevaba poco tiempo aquí y nadie conocía mi cara; apenas había datos sobre mí, y era cajero del banco.»
+96:0690|«Henry Crane murió y yo me fui de la ciudad sin hacer ruido. Quemé todo lo que tenía que ver conmigo. Aquí no debía quedar nada que me relacionara con aquello.»
+96:0691|«Me operé la cara y me convertí en Joe Carrington. Me volví a casar con Martha siendo otra persona y engañé incluso a mis propios hijos. Solo a Martha le conté la verdad.»
+96:0692|«Con el dinero del desfalco, McBain me ayudó a montar una inmobiliaria en esta zona. Quince años después volví a esta ciudad convertido en otra persona.»
+96:0693|«Me inquieté mucho cuando Janet quiso casarse con Bill, pero acordé con Edward que mi secreto no se descubriría jamás. Pensaba que lo importante era que mi hija fuera feliz. Pero...»
+96:0694|«Bill Robbins descubrió nuestra trampa gracias a Manuel Berkeley y nos chantajeó. Nosotros queríamos conservar la vida que teníamos. Y Bill quería destruirla...»
+96:0695|«En aquel momento le quité sin pensar el bisturí a Simon y apuñalé a Bill por la espalda una y otra vez... Ahí terminó nuestro crimen perfecto.»
+96:0696|«Nuestro último plan era cargarle la culpa a otro. Pero cuando las sospechas recayeron en mi propia hija, decidí confesarlo todo.»
+96:0697|«El culpable soy yo...»
+96:0698|El asesinato de Bill Robbins tuvo un final inesperado con la confesión de Joe Carrington, es decir, del propio Henry Crane.
